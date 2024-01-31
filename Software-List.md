@@ -94,7 +94,7 @@ Version 16 (30/1/2024) (Current):
 - Updated K-Lite Codec Pack to version 18.05.
 - Added Pale Moon for Windows XP and Windows Vista.
 
-Version 15 (27/1/2024) (Current):
+Version 15 (28/1/2024):
 - Added Arduino IDE.
 - Updated Supermium to version 121.
 - Added Supermium for Windows XP.
