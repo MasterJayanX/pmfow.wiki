@@ -11,7 +11,7 @@
 | `bitwarden`    | Bitwarden: password manager                     | Windows 7 to Windows 10          |
 | `bleachbit`    | BleachBit: deletes unnecessary files from your system | Windows 7 to Windows 10          |
 | `blender`      | Blender: 3D modeling tool                       | Windows 2000 to Windows 10       |
-| `blendercompat`| BlenderCompat: Blender for Windows 7            | Windows 7 and Windows 8 (64-bit) |
+| `blendercompat`| BlenderCompat: Blender for Windows 7            | Windows 7 and Windows 8/8.1 (64-bit) |
 | `brave`        | Brave Browser                                   | Windows 7 to Windows 10          |
 | `cdburnerxp`   | CDBurnerXP                                     | Windows XP to Windows 10         |
 | `chromium`     | Chromium: web browser                          | Windows XP to Windows 10         |
@@ -60,10 +60,12 @@
 | `paint.net`    | Paint.NET: image editor                        | Windows XP to Windows 10         |
 | `pale-moon`    | Pale Moon: web browser                         | Windows 7 to Windows 10          |
 | `peazip`       | PeaZip: file compressor and decompressor       | Windows 2000 to Windows 10       |
+| `pidgin`       | Pidgin: chat client                            | Windows XP to Windows 10         |
 | `playnite`     | Playnite: game launcher                        | Windows 7 to Windows 10          |
 | `python`       | Python 2: programming language                 | Windows 2000 to Windows 10       |
 | `python3`      | Python 3: programming language                 | Windows 2000 to Windows 10       |
 | `qbittorrent`  | qBitTorrent: torrent client                    | Windows 2000 to Windows 10       |
+| `r3dfox`       | r3dfox: Firefox fork for Windows 7 and 8.1     | Windows 7 and Windows 8/8.1 (64-bit) |
 | `retroarch`    | RetroArch: multi-emulator                      | Windows 2000 to Windows 10       |
 | `rufus`        | Rufus: creates bootable USB drives             | Windows XP to Windows 10         |
 | `scratch`      | Scratch: programming language with blocks      | Windows 2000 to Windows 10       |
@@ -82,10 +84,15 @@
 | `vscodium`     | VSCodium: alternative to VSCode                | Windows 7 to Windows 10          |
 | `winrar`       | WinRAR: file compressor and decompressor       | Windows XP to Windows 10         |
 | `winscp`       | WinSCP: FTP, SFTP and SSH client               | Windows 7 to Windows 10          |
-| `xpchrome`     | XPChrome                                       | Windows XP and Windows Vista     |
 | `xpmode`       | Windows XP Mode                                | Windows 7 only                   |
 
 ## Changelog
+
+Version 16 (30/1/2024) (Current):
+- Added r3dfox and Pidgin.
+- Removed xpchrome because of potential privacy concerns and the fact that Supermium is now on Windows XP and it's better.
+- Updated K-Lite Codec Pack to version 18.05.
+- Added Pale Moon for Windows XP and Windows Vista.
 
 Version 15 (27/1/2024) (Current):
 - Added Arduino IDE.
