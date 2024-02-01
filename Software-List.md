@@ -4,8 +4,8 @@
 |----------------|-------------------------------------------------|----------------------------------|
 | `7-zip`        | 7-zip 23.01: file compressor and decompressor   | Windows 2000 to Windows 10       |
 | `7-zip-old`    | 7-zip 9.20                                      | Windows 2000 only                |
-| `arduino`      | Arduino IDE                                     | Windows XP to Windows 10         |
-| `audacity`     | Audacity: audio editor                          | Windows XP to Windows 10         |
+| `arduino`      | Arduino IDE                                     | Windows 2000 to Windows 10         |
+| `audacity`     | Audacity: audio editor                          | Windows 2000 to Windows 10         |
 | `balenaetcher` | balenaEtcher: creates bootable drives           | Windows 7 to Windows 10          |
 | `bcuninstaller`| Bulk Crap Uninstaller                           | Windows XP to Windows 10         |
 | `bitwarden`    | Bitwarden: password manager                     | Windows 7 to Windows 10          |
@@ -73,6 +73,8 @@
 | `sharex`       | ShareX: screenshot tool                        | Windows XP to Windows 10         |
 | `sumatrapdf`   | SumatraPDF: PDF reader                         | Windows 2000 to Windows 10       |
 | `supermium`    | Supermium: web browser for Legacy Windows      | Windows XP to Windows 8.1        |
+| `thorium`      | Thorium: Chromium-based browser                | Windows 7 to Windows 10          |
+| `thorium-sse3` | Thorium for SSE3-capable CPUs                  | Windows 7 to Windows 10          |
 | `thunderbird`  | Thunderbird: e-mail client                     | Windows 2000 to Windows 10       |
 | `tor`          | Tor Browser                                    | Windows XP to Windows 10         |
 | `timezones`    | 2017 timezones for Windows NT 5.x              | Windows 2000 and Windows XP      |
@@ -88,7 +90,12 @@
 
 ## Changelog
 
-Version 16 (30/1/2024) (Current):
+Version 17 (1/2/2024) (Current):
+- Added Thorium.
+- Added Arduino IDE for Windows 2000
+- Updated VSCodium to version 1.85.2.
+
+Version 16 (30/1/2024):
 - Added r3dfox and Pidgin.
 - Removed xpchrome because of potential privacy concerns and the fact that Supermium is now on Windows XP and it's better.
 - Updated K-Lite Codec Pack to version 18.05.
