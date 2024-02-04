@@ -4,33 +4,36 @@
 |----------------|-------------------------------------------------|----------------------------------|
 | `7-zip`        | 7-zip 23.01: file compressor and decompressor   | Windows 2000 to Windows 10       |
 | `7-zip-old`    | 7-zip 9.20                                      | Windows 2000 only                |
-| `arduino`      | Arduino IDE                                     | Windows 2000 to Windows 10         |
-| `audacity`     | Audacity: audio editor                          | Windows 2000 to Windows 10         |
+| `aimp`         | AIMP: audio player                              | Windows 2000 to Windows 10       |
+| `arduino`      | Arduino IDE                                     | Windows 2000 to Windows 10       |
+| `audacity`     | Audacity: audio editor                          | Windows 2000 to Windows 10       |
 | `balenaetcher` | balenaEtcher: creates bootable drives           | Windows 7 to Windows 10          |
 | `bcuninstaller`| Bulk Crap Uninstaller                           | Windows XP to Windows 10         |
 | `bitwarden`    | Bitwarden: password manager                     | Windows 7 to Windows 10          |
-| `bleachbit`    | BleachBit: deletes unnecessary files from your system | Windows 7 to Windows 10          |
+| `bleachbit`    | BleachBit: deletes unnecessary files from your system | Windows 7 to Windows 10    |
 | `blender`      | Blender: 3D modeling tool                       | Windows 2000 to Windows 10       |
 | `blendercompat`| BlenderCompat: Blender for Windows 7            | Windows 7 and Windows 8/8.1 (64-bit) |
 | `brave`        | Brave Browser                                   | Windows 7 to Windows 10          |
-| `cdburnerxp`   | CDBurnerXP                                     | Windows XP to Windows 10         |
-| `chromium`     | Chromium: web browser                          | Windows XP to Windows 10         |
-| `chromium-nosync`| Chromium-nosync                              | Windows 7 to Windows 10          |
-| `clamav`       | ClamAV: open source antivirus                  | Windows 7 to Windows 10          |
-| `clamsentinel` | ClamSentinel: auto-scanner for ClamWin         | Windows 2000 to Windows 10       |
-| `clamwin`      | ClamWin: open source antivirus                 | Windows 2000 to Windows 10       |
-| `deluge`       | Deluge: torrent client                         | Windows XP to Windows 10         |
-| `dosbox`       | DOSBox: MS-DOS emulator                        | Windows XP to Windows 10         |
-| `dotnet3.5`    | .NET 3.5 SP1                                   | Windows XP and Windows Vista     |
-| `dotnet4`      | .NET 4.0                                       | Windows XP to Windows 7           |
-| `dotnet4.6`    | .NET 4.6                                       | Windows Vista to Windows 8.1     |
-| `everything`   | Everything: search tool                        | Windows XP to Windows 10         |
-| `filezilla`    | Filezilla: FTP client                          | Windows 7 to Windows 10          |
+| `cdburnerxp`   | CDBurnerXP                                      | Windows XP to Windows 10         |
+| `chromium`     | Chromium: web browser                           | Windows XP to Windows 10         |
+| `chromium-nosync`| Chromium-nosync                               | Windows 7 to Windows 10          |
+| `clamav`       | ClamAV: open source antivirus                   | Windows 7 to Windows 10          |
+| `clamsentinel` | ClamSentinel: auto-scanner for ClamWin          | Windows 2000 to Windows 10       |
+| `clamwin`      | ClamWin: open source antivirus                  | Windows 2000 to Windows 10       |
+| `deluge`       | Deluge: torrent client                          | Windows XP to Windows 10         |
+| `dosbox`       | DOSBox: MS-DOS emulator                         | Windows XP to Windows 10         |
+| `dotnet3.5`    | .NET 3.5 SP1                                    | Windows XP and Windows Vista     |
+| `dotnet4`      | .NET 4.0                                        | Windows XP to Windows 7          |
+| `dotnet4.6`    | .NET 4.6                                        | Windows Vista only               |
+| `dotnet4.8`    | .NET 4.8                                        | Windows 7 to Windows 10          |
+| `everything`   | Everything: search tool                         | Windows XP to Windows 10         |
+| `filezilla`    | Filezilla: FTP client                           | Windows 7 to Windows 10          |
 | `firefox`      | Firefox: web browser                           | Windows 2000 to Windows 10       |
 | `firefox-esr`  | Firefox ESR (Extended Support Release)         | Windows 2000 and Windows 10      |
 | `foobar2000`   | foobar2000: audio player                       | Windows XP to Windows 10         |
 | `freedownloadmanager` | Free Download Manager                   | Windows XP to Windows 10         |
 | `gimp`         | GIMP: image editor                             | Windows XP to Windows 10         |
+| `handbrake`    | HandBrake: media files converter               | Windows XP to Windows 10         |
 | `imdisk`       | ImDisk: mounts virtual disks                   | Windows 2000 to Windows 10       |
 | `inkscape`     | Inkscape: vector graphics editor               | Windows 2000 to Windows 10       |
 | `irfanview`    | IrfanView: image viewer                        | Windows XP to Windows 10         |
@@ -90,7 +93,12 @@
 
 ## Changelog
 
-Version 17 (1/2/2024) (Current):
+Version 18 (4/2/2024) (Current):
+- Added AIMP and HandBrake.
+- Updated r3dfox to the latest build.
+- Replaced .NET 4.6 with .NET 4.8 for Windows 7 and 8/8.1.
+
+Version 17 (1/2/2024):
 - Added Thorium.
 - Added Arduino IDE for Windows 2000
 - Updated VSCodium to version 1.85.2.
