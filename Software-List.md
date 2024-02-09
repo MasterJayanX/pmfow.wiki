@@ -14,6 +14,7 @@
 | `blender`      | Blender: 3D modeling tool                       | Windows 2000 to Windows 10       |
 | `blendercompat`| BlenderCompat: Blender for Windows 7            | Windows 7 and Windows 8/8.1 (64-bit) |
 | `brave`        | Brave Browser                                   | Windows 7 to Windows 10          |
+| `calibre       | calibre: e-book manager                         | Windows Vista to Windows 10      |
 | `cdburnerxp`   | CDBurnerXP                                      | Windows XP to Windows 10         |
 | `chromium`     | Chromium: web browser                           | Windows XP to Windows 10         |
 | `chromium-nosync`| Chromium-nosync                               | Windows 7 to Windows 10          |
@@ -21,11 +22,13 @@
 | `clamsentinel` | ClamSentinel: auto-scanner for ClamWin          | Windows 2000 to Windows 10       |
 | `clamwin`      | ClamWin: open source antivirus                  | Windows 2000 to Windows 10       |
 | `deluge`       | Deluge: torrent client                          | Windows XP to Windows 10         |
+| `dolphin`      | Dolphin emulator: Gamecube/Wii emulator         | Windows XP to Windows 10         |
 | `dosbox`       | DOSBox: MS-DOS emulator                         | Windows XP to Windows 10         |
 | `dotnet3.5`    | .NET 3.5 SP1                                    | Windows XP and Windows Vista     |
 | `dotnet4`      | .NET 4.0                                        | Windows XP to Windows 7          |
 | `dotnet4.6`    | .NET 4.6                                        | Windows Vista only               |
 | `dotnet4.8`    | .NET 4.8                                        | Windows 7 to Windows 10          |
+| `epsxe`        | ePSXe: PS1 emulator                             | Windows XP to Windows 10         |
 | `everything`   | Everything: search tool                         | Windows XP to Windows 10         |
 | `filezilla`    | Filezilla: FTP client                           | Windows 7 to Windows 10          |
 | `firefox`      | Firefox: web browser                           | Windows 2000 to Windows 10       |
@@ -40,9 +43,10 @@
 | `itunes`       | iTunes: audio player                           | Windows XP to Windows 10         |
 | `java`         | Java                                           | Windows 2000 to Windows 10       |
 | `k-lite-codec` | K-Lite Codec Pack                              | Windows XP to Windows 10         |
+| `k-meleon`     | K-Meleon: web browser                          | Windows XP to Windows 10         |
 | `kodi`         | Kodi: Media Center Tool                        | Windows 7 to Windows 10          |
 | `krita`        | Krita: drawing tool                            | Windows 7 to Windows 10          |
-| `legacyupdate` | Legacy Update: Windows Update for Legacy Windows | Windows 2000 to Windows 8         |
+| `legacyupdate` | Legacy Update: Windows Update for Legacy Windows | Windows 2000 to Windows 8      |
 | `libreoffice`  | LibreOffice: Office suite                      | Windows XP to Windows 10         |
 | `librewolf`    | LibreWolf: private web browser                 | Windows 7 to Windows 10          |
 | `lightshot`    | Lightshot: screenshot tool                     | Windows XP to Windows 10         |
@@ -52,8 +56,9 @@
 | `multimc`      | MultiMC: open source Minecraft Launcher        | Windows XP to Windows 10         |
 | `mypal`        | Mypal 29.3.0: web browser                      | Windows XP and Windows Vista     |
 | `mypal68`      | Mypal 68.13.1: web browser                     | Windows XP and Windows Vista     |
-| `naps2`        | NAPS2: PDF scanner                             | Windows XP to Windows 10          |
-| `notepad++`    | Notepad++: text editor                         | Windows XP to Windows 10          |
+| `naps2`        | NAPS2: PDF scanner                             | Windows XP to Windows 10         |
+| `new-moon`     | New Moon: web browser                          | Windows XP and Windows Vista     |
+| `notepad++`    | Notepad++: text editor                         | Windows XP to Windows 10         |
 | `obs-studio`   | OBS Studio: video and streaming tool           | Windows 7 to Windows 10          |
 | `oneclickappinstaller` | OneClickAppInstaller                   | Windows 7 to Windows 10          |
 | `onecoreapi`   | OneCore API                                    | Windows XP only                  |
@@ -93,7 +98,12 @@
 
 ## Changelog
 
-Version 18 (4/2/2024) (Current):
+Version 19 (9/2/2024) (0.2.x only) (Current):
+- Added calibre, Dolphin, ePSXe, K-Meleon and New Moon.
+- Updated r3dfox to the latest build.
+- Switched to the msi installer for VLC and updated to version 3.0.20. 
+
+Version 18 (4/2/2024):
 - Added AIMP and HandBrake.
 - Updated r3dfox to the latest build.
 - Replaced .NET 4.6 with .NET 4.8 for Windows 7 and 8/8.1.
