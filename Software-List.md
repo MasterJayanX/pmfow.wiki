@@ -14,7 +14,7 @@
 | `blender`      | Blender: 3D modeling tool                       | Windows 2000 to Windows 10       |
 | `blendercompat`| BlenderCompat: Blender for Windows 7            | Windows 7 and Windows 8/8.1 (64-bit) |
 | `brave`        | Brave Browser                                   | Windows 7 to Windows 10          |
-| `calibre       | calibre: e-book manager                         | Windows Vista to Windows 10      |
+| `calibre`      | calibre: e-book manager                         | Windows Vista to Windows 10      |
 | `cdburnerxp`   | CDBurnerXP                                      | Windows XP to Windows 10         |
 | `chromium`     | Chromium: web browser                           | Windows XP to Windows 10         |
 | `chromium-nosync`| Chromium-nosync                               | Windows 7 to Windows 10          |
@@ -98,7 +98,7 @@
 
 ## Changelog
 
-Version 19 (9/2/2024) (0.2.x only) (Current):
+Version 19 (9/2/2024) (Current):
 - Added calibre, Dolphin, ePSXe, K-Meleon and New Moon.
 - Updated r3dfox to the latest build.
 - Switched to the msi installer for VLC and updated to version 3.0.20. 
