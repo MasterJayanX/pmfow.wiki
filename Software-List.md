@@ -17,7 +17,7 @@
 | `calibre`      | calibre: e-book manager                         | Windows Vista to Windows 10      |
 | `cdburnerxp`   | CDBurnerXP                                      | Windows XP to Windows 10         |
 | `chromium`     | Chromium: web browser                           | Windows XP to Windows 10         |
-| `chromium-nosync`| Chromium-nosync                               | Windows 7 to Windows 10          |
+| `chromium-nosync`| Chromium without Google account sync          | Windows 7 to Windows 10          |
 | `clamav`       | ClamAV: open source antivirus                   | Windows 7 to Windows 10          |
 | `clamsentinel` | ClamSentinel: auto-scanner for ClamWin          | Windows 2000 to Windows 10       |
 | `clamwin`      | ClamWin: open source antivirus                  | Windows 2000 to Windows 10       |
@@ -101,7 +101,7 @@
 Version 19 (9/2/2024) (Current):
 - Added calibre, Dolphin, ePSXe, K-Meleon and New Moon.
 - Updated r3dfox to the latest build.
-- Switched to the msi installer for VLC and updated to version 3.0.20. 
+- Switched to the msi installer for VLC and updated it to version 3.0.20. 
 
 Version 18 (4/2/2024):
 - Added AIMP and HandBrake.
@@ -110,7 +110,7 @@ Version 18 (4/2/2024):
 
 Version 17 (1/2/2024):
 - Added Thorium.
-- Added Arduino IDE for Windows 2000
+- Added Arduino IDE for Windows 2000.
 - Updated VSCodium to version 1.85.2.
 
 Version 16 (30/1/2024):
