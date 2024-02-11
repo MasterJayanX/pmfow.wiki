@@ -98,7 +98,13 @@
 
 ## Changelog
 
-Version 19 (9/2/2024) (Current):
+Version 20 (11/2/2024) (Final version for 0.1.x) (Current):
+- Updated Supermium to version 121-hotfix.
+- Updated K-Meleon to build 20240210.
+- Updated Thunderbird to version 115.7.0.
+- Updated Firefox ESR on Windows 2000 to version 10.0.12.
+
+Version 19 (9/2/2024):
 - Added calibre, Dolphin, ePSXe, K-Meleon and New Moon.
 - Updated r3dfox to the latest build.
 - Switched to the msi installer for VLC and updated it to version 3.0.20. 
