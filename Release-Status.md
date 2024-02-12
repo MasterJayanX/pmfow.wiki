@@ -1,7 +1,7 @@
 | Release branch | Latest release | Codename* | Status       | First release date       | Latest release date | End of Support |
 | -------------- | -------------- | -------- | ------------  | ------------------------ | ------------------- | -------------- |
 | 0.3.x          | None           | Adora    | Not released  | None                     | None                | Undefined      |
-| 0.2.x          | 0.2.0          | Adora    | Stable        | January 28th 2024 (0.2.0-rc1) | February 9th 2024 | Undefined |
+| 0.2.x          | 0.2.1          | Adora    | Stable        | January 28th 2024 (0.2.0-rc1) | February 11th 2024 | Undefined  |
 | 0.1.x          | 0.1.5          | None     | Extended Support | January 8th 2024 (0.1.0) | January 22nd 2024   | April 30th 2024**|
 
 *Most pieces of software use coedenames to identify each release and pmfow is not the exception.
