@@ -98,7 +98,12 @@
 
 ## Changelog
 
-Version 20 (11/2/2024) (Final version for 0.1.x) (Current):
+Version 21 (12/2/2024) (Current):
+- Added nLite.
+- Updated RetroArch to version 1.17.0.
+- Updated NAPS2 to version 7.3.1.
+
+Version 20 (11/2/2024) (Final version for 0.1.x):
 - Updated Supermium to version 121-hotfix.
 - Updated K-Meleon to build 20240210.
 - Updated Thunderbird to version 115.7.0.
