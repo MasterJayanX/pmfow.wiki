@@ -2,7 +2,7 @@
 
 | Software       | Description                                     | Operating Systems                |
 |----------------|-------------------------------------------------|----------------------------------|
-| `7-zip`        | 7-zip 23.01: file compressor and decompressor   | Windows 2000 to Windows 10       |
+| `7-zip`        | 7-zip 23.01: file compressor and decompressor   | Windows 2000 to Windows 10       |          
 | `7-zip-old`    | 7-zip 9.20                                      | Windows 2000 only                |
 | `aimp`         | AIMP: audio player                              | Windows 2000 to Windows 10       |
 | `arduino`      | Arduino IDE                                     | Windows 2000 to Windows 10       |
@@ -58,6 +58,7 @@
 | `mypal68`      | Mypal 68.13.1: web browser                     | Windows XP and Windows Vista     |
 | `naps2`        | NAPS2: PDF scanner                             | Windows XP to Windows 10         |
 | `new-moon`     | New Moon: web browser                          | Windows XP and Windows Vista     |
+| `nlite`        | nLite                                          | Windows XP to Windows 8          |
 | `notepad++`    | Notepad++: text editor                         | Windows XP to Windows 10         |
 | `obs-studio`   | OBS Studio: video and streaming tool           | Windows 7 to Windows 10          |
 | `oneclickappinstaller` | OneClickAppInstaller                   | Windows 7 to Windows 10          |
