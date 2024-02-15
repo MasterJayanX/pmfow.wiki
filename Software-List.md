@@ -1,42 +1,42 @@
 # Software List
 
-| Software       | Description                                     | Operating Systems                |
-|----------------|-------------------------------------------------|----------------------------------|
-| `7-zip`        | 7-zip 23.01: file compressor and decompressor   | Windows 2000 to Windows 10       |          
-| `7-zip-old`    | 7-zip 9.20                                      | Windows 2000 only                |
-| `aimp`         | AIMP: audio player                              | Windows 2000 to Windows 10       |
-| `arduino`      | Arduino IDE                                     | Windows 2000 to Windows 10       |
-| `audacity`     | Audacity: audio editor                          | Windows 2000 to Windows 10       |
-| `balenaetcher` | balenaEtcher: creates bootable drives           | Windows 7 to Windows 10          |
-| `bcuninstaller`| Bulk Crap Uninstaller                           | Windows XP to Windows 10         |
-| `bitwarden`    | Bitwarden: password manager                     | Windows 7 to Windows 10          |
-| `bleachbit`    | BleachBit: deletes unnecessary files from your system | Windows 7 to Windows 10    |
-| `blender`      | Blender: 3D modeling tool                       | Windows 2000 to Windows 10       |
-| `blendercompat`| BlenderCompat: Blender for Windows 7            | Windows 7 and Windows 8/8.1 (64-bit) |
-| `brave`        | Brave Browser                                   | Windows 7 to Windows 10          |
-| `calibre`      | calibre: e-book manager                         | Windows Vista to Windows 10      |
-| `cdburnerxp`   | CDBurnerXP                                      | Windows XP to Windows 10         |
-| `chromium`     | Chromium: web browser                           | Windows XP to Windows 10         |
-| `chromium-nosync`| Chromium without Google account sync          | Windows 7 to Windows 10          |
-| `clamav`       | ClamAV: open source antivirus                   | Windows 7 to Windows 10          |
-| `clamsentinel` | ClamSentinel: auto-scanner for ClamWin          | Windows 2000 to Windows 10       |
-| `clamwin`      | ClamWin: open source antivirus                  | Windows 2000 to Windows 10       |
-| `deluge`       | Deluge: torrent client                          | Windows XP to Windows 10         |
-| `dolphin`      | Dolphin emulator: Gamecube/Wii emulator         | Windows XP to Windows 10         |
-| `dosbox`       | DOSBox: MS-DOS emulator                         | Windows XP to Windows 10         |
-| `dotnet3.5`    | .NET 3.5 SP1                                    | Windows XP and Windows Vista     |
-| `dotnet4`      | .NET 4.0                                        | Windows XP to Windows 7          |
-| `dotnet4.6`    | .NET 4.6                                        | Windows Vista only               |
-| `dotnet4.8`    | .NET 4.8                                        | Windows 7 to Windows 10          |
-| `epsxe`        | ePSXe: PS1 emulator                             | Windows XP to Windows 10         |
-| `everything`   | Everything: search tool                         | Windows XP to Windows 10         |
-| `filezilla`    | Filezilla: FTP client                           | Windows 7 to Windows 10          |
+| Software       | Description                                    | Operating Systems                |
+|----------------|------------------------------------------------|----------------------------------|
+| `7-zip`        | 7-zip: file compressor and decompressor        | Windows 2000 to Windows 10       |          
+| `aimp`         | AIMP: audio player                             | Windows 2000 to Windows 10       |
+| `arduino`      | Arduino IDE                                    | Windows 2000 to Windows 10       |
+| `audacity`     | Audacity: audio editor                         | Windows 2000 to Windows 10       |
+| `balenaetcher` | balenaEtcher: creates bootable drives          | Windows 7 to Windows 10          |
+| `bcuninstaller`| Bulk Crap Uninstaller                          | Windows XP to Windows 10         |
+| `bitwarden`    | Bitwarden: password manager                    | Windows 7 to Windows 10          |
+| `bleachbit`    | BleachBit: deletes unnecessary files from your system | Windows 7 to Windows 10   |
+| `blender`      | Blender: 3D modeling tool                      | Windows 2000 to Windows 10       |
+| `blendercompat`| BlenderCompat: Blender for Windows 7           | Windows 7 and Windows 8/8.1 (64-bit) |
+| `brave`        | Brave Browser                                  | Windows 7 to Windows 10          |
+| `calibre`      | calibre: e-book manager                        | Windows Vista to Windows 10      |
+| `cdburnerxp`   | CDBurnerXP                                     | Windows XP to Windows 10         |
+| `chromium`     | Chromium: web browser                          | Windows XP to Windows 10         |
+| `chromium-nosync`| Chromium without Google account sync         | Windows 7 to Windows 10          |
+| `clamav`       | ClamAV: open source antivirus                  | Windows 7 to Windows 10          |
+| `clamsentinel` | ClamSentinel: auto-scanner for ClamWin         | Windows 2000 to Windows 10       |
+| `clamwin`      | ClamWin: open source antivirus                 | Windows 2000 to Windows 10       |
+| `deluge`       | Deluge: torrent client                         | Windows XP to Windows 10         |
+| `dolphin`      | Dolphin emulator: Gamecube/Wii emulator        | Windows XP to Windows 10         |
+| `dosbox`       | DOSBox: MS-DOS emulator                        | Windows XP to Windows 10         |
+| `dotnet3.5`    | .NET 3.5 SP1                                   | Windows XP and Windows Vista     |
+| `dotnet4`      | .NET 4.0                                       | Windows XP to Windows 7          |
+| `dotnet4.6`    | .NET 4.6                                       | Windows Vista only               |
+| `dotnet4.8`    | .NET 4.8                                       | Windows 7 to Windows 10          |
+| `epsxe`        | ePSXe: PS1 emulator                            | Windows XP to Windows 10         |
+| `everything`   | Everything: search tool                        | Windows XP to Windows 10         |
+| `filezilla`    | Filezilla: FTP client                          | Windows 7 to Windows 10          |
 | `firefox`      | Firefox: web browser                           | Windows 2000 to Windows 10       |
 | `firefox-esr`  | Firefox ESR (Extended Support Release)         | Windows 2000 and Windows 10      |
 | `foobar2000`   | foobar2000: audio player                       | Windows XP to Windows 10         |
 | `freedownloadmanager` | Free Download Manager                   | Windows XP to Windows 10         |
 | `gimp`         | GIMP: image editor                             | Windows XP to Windows 10         |
 | `handbrake`    | HandBrake: media files converter               | Windows XP to Windows 10         |
+| `iexplore`     | Internet Explorer                              | Windows 2000 to Windows 7        |
 | `imdisk`       | ImDisk: mounts virtual disks                   | Windows 2000 to Windows 10       |
 | `inkscape`     | Inkscape: vector graphics editor               | Windows 2000 to Windows 10       |
 | `irfanview`    | IrfanView: image viewer                        | Windows XP to Windows 10         |
@@ -71,7 +71,7 @@
 | `peazip`       | PeaZip: file compressor and decompressor       | Windows 2000 to Windows 10       |
 | `pidgin`       | Pidgin: chat client                            | Windows XP to Windows 10         |
 | `playnite`     | Playnite: game launcher                        | Windows 7 to Windows 10          |
-| `python`       | Python 2: programming language                 | Windows 2000 to Windows 10       |
+| `python`       | Python 2: programming language                 | Windows 2000 to Windows Vista    |
 | `python3`      | Python 3: programming language                 | Windows 2000 to Windows 10       |
 | `qbittorrent`  | qBitTorrent: torrent client                    | Windows 2000 to Windows 10       |
 | `r3dfox`       | r3dfox: Firefox fork for Windows 7 and 8.1     | Windows 7 and Windows 8/8.1 (64-bit) |
@@ -87,24 +87,32 @@
 | `thunderbird`  | Thunderbird: e-mail client                     | Windows 2000 to Windows 10       |
 | `tor`          | Tor Browser                                    | Windows XP to Windows 10         |
 | `timezones`    | 2017 timezones for Windows NT 5.x              | Windows 2000 and Windows XP      |
-| `ungoogled-chromium` | Ungoogled Chromium: Chromium fork without Google services | Windows 7 to Windows 10 |
+| `ungoogled-chromium` | Ungoogled Chromium: Chromium without Google services | Windows 7 to Windows 10 |
 | `virtualbox`   | Oracle VM Virtualbox: Virtual Machines manager | Windows XP to Windows 10         |
 | `vivaldi`      | Vivaldi: private web browser                   | Windows XP to Windows 10         |
 | `vlc`          | VLC Media Player                               | Windows 2000 to Windows 10       |
 | `vscode`       | Visual Studio Code: text editor                | Windows 7 to Windows 10          |
 | `vscodium`     | VSCodium: alternative to VSCode                | Windows 7 to Windows 10          |
+| `winaero-tweaker` | Winaero Tweaker                             | Windows 7 to Windows 10          |
 | `winrar`       | WinRAR: file compressor and decompressor       | Windows XP to Windows 10         |
 | `winscp`       | WinSCP: FTP, SFTP and SSH client               | Windows 7 to Windows 10          |
 | `xpmode`       | Windows XP Mode                                | Windows 7 only                   |
 
 ## Changelog
 
-Version 21 (12/2/2024) (Current):
+Version 22 (14/2/2024 <3) (Current):
+- Added Internet Explorer and Winaero Tweaker.
+- Removed Python 2 from Windows 7 and later versions of Windows.
+- Removed 7-zip-old from Windows 2000.
+- Updated Python to version 3.12.2.
+- Updated Supermium on Windows XP to version 121-hotfix.
+
+Version 21 (12/2/2024):
 - Added nLite.
 - Updated RetroArch to version 1.17.0.
 - Updated NAPS2 to version 7.3.1.
 
-Version 20 (11/2/2024) (Final version for 0.1.x):
+Version 20 (11/2/2024) (Final version for 0.1.x for now):
 - Updated Supermium to version 121-hotfix.
 - Updated K-Meleon to build 20240210.
 - Updated Thunderbird to version 115.7.0.
