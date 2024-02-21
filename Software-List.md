@@ -12,7 +12,7 @@
 | `bleachbit`    | BleachBit: deletes unnecessary files from your system | Windows 7 to Windows 10   |
 | `blender`      | Blender: 3D modeling tool                      | Windows 2000 to Windows 10       |
 | `blendercompat`| BlenderCompat: Blender for Windows 7           | Windows 7 and Windows 8/8.1 (64-bit) |
-| `brave`        | Brave Browser                                  | Windows 7 to Windows 10          |
+| `brave`        | Brave: private web browser                     | Windows 7 to Windows 10          |
 | `calibre`      | calibre: e-book manager                        | Windows Vista to Windows 10      |
 | `cdburnerxp`   | CDBurnerXP                                     | Windows XP to Windows 10         |
 | `chromium`     | Chromium: web browser                          | Windows XP to Windows 10         |
@@ -88,11 +88,12 @@
 | `tor`          | Tor Browser                                    | Windows XP to Windows 10         |
 | `timezones`    | 2017 timezones for Windows NT 5.x              | Windows 2000 and Windows XP      |
 | `ungoogled-chromium` | Ungoogled Chromium: Chromium without Google services | Windows 7 to Windows 10 |
-| `virtualbox`   | Oracle VM Virtualbox: Virtual Machines manager | Windows XP to Windows 10         |
+| `virtualbox`   | Oracle VM Virtualbox: hypervisor               | Windows XP to Windows 10         |
 | `vivaldi`      | Vivaldi: private web browser                   | Windows XP to Windows 10         |
 | `vlc`          | VLC Media Player                               | Windows 2000 to Windows 10       |
 | `vscode`       | Visual Studio Code: text editor                | Windows 7 to Windows 10          |
 | `vscodium`     | VSCodium: alternative to VSCode                | Windows 7 to Windows 10          |
+| `waterfox`     | Waterfox: web browser                          | Windows 7 to Windows 10 (64-bit only) |
 | `winaero-tweaker` | Winaero Tweaker                             | Windows 7 to Windows 10          |
 | `winrar`       | WinRAR: file compressor and decompressor       | Windows XP to Windows 10         |
 | `winscp`       | WinSCP: FTP, SFTP and SSH client               | Windows 7 to Windows 10          |
@@ -100,7 +101,15 @@
 
 ## Changelog
 
-Version 22 (14/2/2024 <3) (Current):
+Version 23 (21/2/2024) (Current):
+- Added Waterfox.
+- Updated Thorium to version 121.
+- Updated Firefox to version 123.0 for Windows 10 and 115.8.0 for Windows 7 and 8/8.1.
+- Updated K-Meleon to build 20240217.
+- Updated MPC-HC to version 2.1.5.
+- Updated K-Lite Codec Pack to version 18.10.
+
+Version 22 (14/2/2024 <3):
 - Added Internet Explorer and Winaero Tweaker.
 - Removed Python 2 from Windows 7 and later versions of Windows.
 - Removed 7-zip-old from Windows 2000.
