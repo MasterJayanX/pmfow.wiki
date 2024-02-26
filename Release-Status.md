@@ -6,7 +6,7 @@
 
 *Most pieces of software use coedenames to identify each release and pmfow is not the exception.
 
-**This date is for the end of Extended Support, which is programmed for Marcgh 31st (originally, it was going to be on April 30th, but I changed the date due to lack of time), which means that after that date, you will no longer be able to update the app repositories for any version that belongs to the 0.1.x branch, which in this case is because the files will be changed from .txt to .dat in version 0.2.0.
+**This date is for the end of Extended Support, which is programmed for March 31st (originally, it was going to be on April 30th, but I changed the date due to lack of time), which means that after that date, you will no longer be able to update the app repositories for any version that belongs to the 0.1.x branch, which in this case is because the files were changed from .txt to .dat in version 0.2.0.
 
 Meaning of each status:
 
