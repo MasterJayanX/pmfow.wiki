@@ -101,7 +101,13 @@
 
 ## Changelog
 
-Version 23 (21/2/2024) (Current):
+Version 24 (2/3/2024) (Current):
+- Updated K-Meleon to build 20240302.
+- Updated Notepad++ to version 8.6.4.
+- Updated Pale Moon to version 33.0.1.
+- Updated WinRAR to version 7.00.
+
+Version 23 (21/2/2024):
 - Added Waterfox.
 - Updated Thorium to version 121.
 - Updated Firefox to version 123.0 for Windows 10 and 115.8.0 for Windows 7 and 8/8.1.
