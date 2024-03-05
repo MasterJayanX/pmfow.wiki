@@ -20,6 +20,7 @@
 | `clamav`       | ClamAV: open source antivirus                  | Windows 7 to Windows 10          |
 | `clamsentinel` | ClamSentinel: auto-scanner for ClamWin         | Windows 2000 to Windows 10       |
 | `clamwin`      | ClamWin: open source antivirus                 | Windows 2000 to Windows 10       |
+| `cpu-z`        | CPU-Z: check information about your CPU        | Windows 2000 to Windows 10       |
 | `deluge`       | Deluge: torrent client                         | Windows XP to Windows 10         |
 | `dolphin`      | Dolphin emulator: Gamecube/Wii emulator        | Windows XP to Windows 10         |
 | `dosbox`       | DOSBox: MS-DOS emulator                        | Windows XP to Windows 10         |
@@ -69,7 +70,7 @@
 | `paint.net`    | Paint.NET: image editor                        | Windows XP to Windows 10         |
 | `pale-moon`    | Pale Moon: web browser                         | Windows 7 to Windows 10          |
 | `peazip`       | PeaZip: file compressor and decompressor       | Windows 2000 to Windows 10       |
-| `pidgin`       | Pidgin: chat client                            | Windows XP to Windows 10         |
+| `pidgin`       | Pidgin: chat client                            | Windows 2000 to Windows 10       |
 | `playnite`     | Playnite: game launcher                        | Windows 7 to Windows 10          |
 | `python`       | Python 2: programming language                 | Windows 2000 to Windows Vista    |
 | `python3`      | Python 3: programming language                 | Windows 2000 to Windows 10       |
@@ -101,7 +102,14 @@
 
 ## Changelog
 
-Version 24 (2/3/2024) (Current):
+Version 25 (5/3/2024) (Last version for 0.1.x) (Current):
+- Added CPU-Z.
+- Added Pidgin for Windows 2000.
+- Updated PeaZip to version 9.7.1.
+- Updated Pidgin to version 2.14.13.
+- Updated Supermium to version 122.
+
+Version 24 (2/3/2024):
 - Updated K-Meleon to build 20240302.
 - Updated Notepad++ to version 8.6.4.
 - Updated Pale Moon to version 33.0.1.
