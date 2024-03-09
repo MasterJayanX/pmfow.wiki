@@ -54,6 +54,7 @@
 | `mGBA`         | mGBA: Gameboy Advance emulator                 | Windows Vista to Windows 10      |
 | `mpc-be`       | Media Player Classic Black Edition (MPC-BE)    | Windows 7 to Windows 10          |
 | `mpc-hc`       | Media Player Classic Home Cinema (MPC-HC)      | Windows XP to Windows 10         |
+| `mpv`          | mpv: Media Player                              | Windows 7 to Windows 10          |
 | `multimc`      | MultiMC: open source Minecraft Launcher        | Windows XP to Windows 10         |
 | `mypal`        | Mypal 29.3.0: web browser                      | Windows XP and Windows Vista     |
 | `mypal68`      | Mypal 68.13.1: web browser                     | Windows XP and Windows Vista     |
@@ -102,7 +103,14 @@
 
 ## Changelog
 
-Version 25 (5/3/2024) (Last version for 0.1.x) (Current):
+Version 26 (9/3/2024) (Current):
+- Added mpv.
+- Updated K-Meleon to build 20230309.
+- Updated New Moon to build 20230309.
+- Updated paint.net to version 5.0.13.
+- Updated Supermium to version 122-hotfix.
+
+Version 25 (5/3/2024) (Last version for 0.1.x):
 - Added CPU-Z.
 - Added Pidgin for Windows 2000.
 - Updated PeaZip to version 9.7.1.
