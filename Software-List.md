@@ -103,7 +103,13 @@
 
 ## Changelog
 
-Version 26 (9/3/2024) (Current):
+Version 27 (12/3/2024) (Current):
+- Updated K-Lite Codec Pack to version 18.20.
+- Updated MPC-HC to version 2.1.7.2.
+- Updated r3dfox to version 123.
+- Updated WinSCP to version 6.3.2.
+
+Version 26 (9/3/2024):
 - Added mpv.
 - Updated K-Meleon to build 20230309.
 - Updated New Moon to build 20230309.
