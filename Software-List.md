@@ -102,8 +102,13 @@
 | `xpmode`       | Windows XP Mode                                | Windows 7 only                   |
 
 ## Changelog
+Version 28 (23/3/2024) (Current):
+- Updated Firefox to version 124.0.1.
+- Updated K-Meleon to build 20240323.
+- Updated New Moon to build 20240323.
+- Updated r3dfox to version 124.0.2.
 
-Version 27 (12/3/2024) (Current):
+Version 27 (12/3/2024):
 - Updated K-Lite Codec Pack to version 18.20.
 - Updated MPC-HC to version 2.1.7.2.
 - Updated r3dfox to version 123.
