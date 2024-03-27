@@ -48,7 +48,7 @@
 | `kodi`         | Kodi: Media Center Tool                        | Windows 7 to Windows 10          |
 | `krita`        | Krita: drawing tool                            | Windows 7 to Windows 10          |
 | `legacyupdate` | Legacy Update: Windows Update for Legacy Windows | Windows 2000 to Windows 8      |
-| `libreoffice`  | LibreOffice: Office suite                      | Windows XP to Windows 10         |
+| `libreoffice`  | LibreOffice: Office suite                      | Windows 2000 to Windows 10       |
 | `librewolf`    | LibreWolf: private web browser                 | Windows 7 to Windows 10          |
 | `lightshot`    | Lightshot: screenshot tool                     | Windows XP to Windows 10         |
 | `mGBA`         | mGBA: Gameboy Advance emulator                 | Windows Vista to Windows 10      |
@@ -102,7 +102,14 @@
 | `xpmode`       | Windows XP Mode                                | Windows 7 only                   |
 
 ## Changelog
-Version 28 (23/3/2024) (Current):
+Version 29 (27/3/2024) (Current):
+- Added LibreOffice for Windows 2000.
+- Updated AIMP to version 5.30.2541.
+- Updated Chromium to version 123.
+- Updated NAPS2 to version 7.4.0.
+- Updated Thorium to version M122.
+
+Version 28 (23/3/2024):
 - Updated Firefox to version 124.0.1.
 - Updated K-Meleon to build 20240323.
 - Updated New Moon to build 20240323.
