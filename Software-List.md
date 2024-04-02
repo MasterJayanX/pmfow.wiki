@@ -95,6 +95,7 @@
 | `vlc`          | VLC Media Player                               | Windows 2000 to Windows 10       |
 | `vscode`       | Visual Studio Code: text editor                | Windows 7 to Windows 10          |
 | `vscodium`     | VSCodium: alternative to VSCode                | Windows 7 to Windows 10          |
+| `vxkex`        | VxKex                                          | Windows 7 only                   |
 | `waterfox`     | Waterfox: web browser                          | Windows 7 to Windows 10 (64-bit only) |
 | `winaero-tweaker` | Winaero Tweaker                             | Windows 7 to Windows 10          |
 | `winrar`       | WinRAR: file compressor and decompressor       | Windows XP to Windows 10         |
@@ -102,7 +103,16 @@
 | `xpmode`       | Windows XP Mode                                | Windows 7 only                   |
 
 ## Changelog
-Version 29 (27/3/2024) (Current):
+Version 30 (2/4/2024) (Current):
+- Added VxKex
+- Updated Dolphin to version 5.0-21264
+- Updated Firefox to version 124.0.2 and Firefox ESR to version 115.9.1.
+- Updated K-Meleon to build 20240330.
+- Updated r3dfox to version 124.0.2-aero.
+- Updated Pale Moon to version 33.0.2.
+- Updated Thunderbird to version 115.9.0.
+
+Version 29 (27/3/2024):
 - Added LibreOffice for Windows 2000.
 - Updated AIMP to version 5.30.2541.
 - Updated Chromium to version 123.
