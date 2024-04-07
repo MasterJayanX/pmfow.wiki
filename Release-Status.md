@@ -16,3 +16,21 @@ Meaning of each status:
 - Discontinued: The branch is no longer supported and you should update to a newer version.
 - Not released: No releases have been made for this branch yet.
 
+# History of changes and new releases:
+Note: Any releases marked as deprecated are releases that you should no longer use because they are old and there are newer and more stable and reliable releases. The oldest release that is still safe to use currently is version 0.2.0 (released on Feb. 9 2024).
+
+6/4/2024:
+- Released 0.3.0-rc2.
+- Marked releases 0.2.0-rc1, 0.2.0-rc2 and 0.3.0-beta as deprecated.
+
+31/3/2024:
+- Marked release 0.1.5 as deprecated.
+- Disabled app repository updates for 0.1.x (EOL).
+
+28/3/2024:
+- Marked releases from 0.1.0 to 0.1.4.1 as deprecated.
+
+12/3/2024:
+- Released 0.3.0-rc1.
+
+Earlier dates coming soon...
