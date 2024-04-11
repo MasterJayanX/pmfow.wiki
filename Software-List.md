@@ -30,6 +30,7 @@
 | `dotnet4.8`    | .NET 4.8                                       | Windows 7 to Windows 10          |
 | `epsxe`        | ePSXe: PS1 emulator                            | Windows XP to Windows 10         |
 | `everything`   | Everything: search tool                        | Windows XP to Windows 10         |
+| `extended-kernel | Extended Kernel                              | Windows 2000 only                |
 | `filezilla`    | Filezilla: FTP client                          | Windows 7 to Windows 10          |
 | `firefox`      | Firefox: web browser                           | Windows 2000 to Windows 10       |
 | `firefox-esr`  | Firefox ESR (Extended Support Release)         | Windows 2000 and Windows 10      |
@@ -62,6 +63,7 @@
 | `new-moon`     | New Moon: web browser                          | Windows XP and Windows Vista     |
 | `nlite`        | nLite                                          | Windows XP to Windows 8          |
 | `notepad++`    | Notepad++: text editor                         | Windows XP to Windows 10         |
+| `noto-emoji`   | Noto Emoji: font for Thorium Legacy.           | Windows XP to Windows 8.1        |
 | `obs-studio`   | OBS Studio: video and streaming tool           | Windows 7 to Windows 10          |
 | `oneclickappinstaller` | OneClickAppInstaller                   | Windows 7 to Windows 10          |
 | `onecoreapi`   | OneCore API                                    | Windows XP only                  |
@@ -76,7 +78,7 @@
 | `python`       | Python 2: programming language                 | Windows 2000 to Windows Vista    |
 | `python3`      | Python 3: programming language                 | Windows 2000 to Windows 10       |
 | `qbittorrent`  | qBitTorrent: torrent client                    | Windows 2000 to Windows 10       |
-| `r3dfox`       | r3dfox: Firefox fork for Windows 7 and 8.1     | Windows 7 and Windows 8/8.1 (64-bit) |
+| `r3dfox`       | r3dfox: Firefox fork for Windows 7 and 8.1     | Windows 7 to Windows 10          |
 | `retroarch`    | RetroArch: multi-emulator                      | Windows 2000 to Windows 10       |
 | `rufus`        | Rufus: creates bootable USB drives             | Windows XP to Windows 10         |
 | `scratch`      | Scratch: programming language with blocks      | Windows 2000 to Windows 10       |
@@ -84,8 +86,9 @@
 | `sharex`       | ShareX: screenshot tool                        | Windows XP to Windows 10         |
 | `sumatrapdf`   | SumatraPDF: PDF reader                         | Windows 2000 to Windows 10       |
 | `supermium`    | Supermium: web browser for Legacy Windows      | Windows XP to Windows 8.1        |
-| `thorium`      | Thorium: Chromium-based browser                | Windows 7 to Windows 10          |
-| `thorium-sse3` | Thorium for SSE3-capable CPUs                  | Windows 7 to Windows 10          |
+| `thorium`      | Thorium: Chromium-based browser                | Windows XP to Windows 10         |
+| `thorium-sse3` | Thorium for SSE3-capable CPUs                  | Windows 7 to Windows 10 (64-bit) |
+| `thorium-sse2` | Thorium for SSE2-capable CPUs                  | Windows 7 to Windows 10 (32-bit) |
 | `thunderbird`  | Thunderbird: e-mail client                     | Windows 2000 to Windows 10       |
 | `tor`          | Tor Browser                                    | Windows XP to Windows 10         |
 | `timezones`    | 2017 timezones for Windows NT 5.x              | Windows 2000 and Windows XP      |
@@ -100,10 +103,21 @@
 | `winaero-tweaker` | Winaero Tweaker                             | Windows 7 to Windows 10          |
 | `winrar`       | WinRAR: file compressor and decompressor       | Windows XP to Windows 10         |
 | `winscp`       | WinSCP: FTP, SFTP and SSH client               | Windows 7 to Windows 10          |
+| `wlupdator     | WLUpdate: tool that allows you to install Ext. Kernel | Windows 2000 only         |
 | `xpmode`       | Windows XP Mode                                | Windows 7 only                   |
 
 ## Changelog
-Version 30 (2/4/2024) (Current):
+
+Version 31(11/4/2024) (Current):
+- Added Extended Kernel and WLUpdater for Windows 2000.
+- Added Noto Emoji for Thorium Browser.
+- Added r3dfox for 32-bit Windows and Windows 10.
+- Added Thorium for Windows XP and Vista.
+- Updated r3dfox to version 124.0.3-hotfix.
+- Updated Thorium to version 122.0.6261.158.
+- Updated Ungoogled Chromium to version 123.
+
+Version 30 (2/4/2024):
 - Added VxKex
 - Updated Dolphin to version 5.0-21264
 - Updated Firefox to version 124.0.2 and Firefox ESR to version 115.9.1.
