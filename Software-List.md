@@ -108,7 +108,18 @@
 
 ## Changelog
 
-Version 31(11/4/2024) (Current):
+Version 32 (12/5/2024) (Current):
+- Updated Chromium to version 124.
+- Updated Firefox to version 125.0.3.
+- Updated K-Meleon to build 20240511.
+- Updated MPC-HC to version 2.2.1.
+- Updated Mypal to version 68.14.1b.
+- Updated New Moon to build 20240511.
+- Updated r3dfox to version 125.0.3.
+- Updated Supermium to version 122-r4.
+- Updated Vivaldi to version 6.7.
+
+Version 31 (11/4/2024):
 - Added Extended Kernel and WLUpdater for Windows 2000.
 - Added Noto Emoji for Thorium Browser.
 - Added r3dfox for 32-bit Windows and Windows 10.
