@@ -1,12 +1,10 @@
 | Release branch | Latest release | Codename* | Status       | First stable release date | Latest release date | End of Support |
 | -------------- | -------------- | -------- | ------------  | ------------------------ | ------------------- | -------------- |
-| 0.3.x          | 0.3.0-rc2      | Adora    | Development   | March 12th 2024 (0.3.0-rc1)** | April 6th 2024 | Undefined |
-| 0.2.x          | 0.2.2          | Adora    | Stable        | February 9th 2024 (0.2.0) | March 6th 2024 | Undefined |
-| 0.1.x          | 0.1.5          | None     | Extended Support | January 8th 2024 (0.1.0) | January 22nd 2024 | March 31st 2024|
+| 0.3.x          | 0.3.0          | Adora    | Stable        | July 7th 2024 (0.3.0) | July 7th 2024 | Undefined |
+| 0.2.x          | 0.2.2          | Adora    | Extended Support | February 9th 2024 (0.2.0) | March 6th 2024 | August 31st 2024 |
+| 0.1.x          | 0.1.5          | None     | Discontinued  | January 8th 2024 (0.1.0) | January 22nd 2024 | March 31st 2024 |
 
 *Most pieces of software use coedenames to identify each release and pmfow is not the exception.
-
-**Will be changed to the stable 0.3.0 once it comes out.
 
 Meaning of each status:
 
@@ -18,6 +16,10 @@ Meaning of each status:
 
 # History of changes and new releases:
 Note: Any releases marked as deprecated are releases that you should no longer use because they are old and there are newer and more stable and reliable releases. The oldest release that is still safe to use currently is version 0.2.0 (released on Feb. 9 2024).
+
+7/7/2024:
+- Released 0.3.0
+- 0.2.x releases are marked as Extended Support now.
 
 6/4/2024:
 - Released 0.3.0-rc2.
