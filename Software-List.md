@@ -30,7 +30,7 @@
 | `dotnet4.8`    | .NET 4.8                                       | Windows 7 to Windows 10          |
 | `epsxe`        | ePSXe: PS1 emulator                            | Windows XP to Windows 10         |
 | `everything`   | Everything: search tool                        | Windows XP to Windows 10         |
-| `extended-kernel | Extended Kernel                              | Windows 2000 only                |
+| `extended-kernel` | Extended Kernel                             | Windows 2000 only                |
 | `filezilla`    | Filezilla: FTP client                          | Windows 7 to Windows 10          |
 | `firefox`      | Firefox: web browser                           | Windows 2000 to Windows 10       |
 | `firefox-esr`  | Firefox ESR (Extended Support Release)         | Windows 2000 and Windows 10      |
@@ -61,7 +61,7 @@
 | `mypal68`      | Mypal 68.13.1: web browser                     | Windows XP and Windows Vista     |
 | `naps2`        | NAPS2: PDF scanner                             | Windows XP to Windows 10         |
 | `new-moon`     | New Moon: web browser                          | Windows XP and Windows Vista     |
-| `nlite`        | nLite                                          | Windows XP to Windows 8          |
+| `nlite`        | nLite                                          | Windows XP to Windows 7          |
 | `notepad++`    | Notepad++: text editor                         | Windows XP to Windows 10         |
 | `noto-emoji`   | Noto Emoji: font for Thorium Legacy.           | Windows XP to Windows 8.1        |
 | `obs-studio`   | OBS Studio: video and streaming tool           | Windows 7 to Windows 10          |
@@ -108,7 +108,17 @@
 
 ## Changelog
 
-Version 32 (12/5/2024) (Current):
+Version 33 (7/7/2024) (Current):
+- Updated 7-zip to version 24.07
+- Updated K-Meleon to version 20240706
+- Updated NAPS2 to version 7.4.3
+- Updated Pale Moon to version 33.2.0
+- Updated r3dfox to version 127.0.2
+- Updated Supermium to version 124
+- Updated Thorium to latest version
+- Updated Thunderbird to version 115.12.2
+
+Version 32 (12/5/2024):
 - Updated Chromium to version 124.
 - Updated Firefox to version 125.0.3.
 - Updated K-Meleon to build 20240511.
