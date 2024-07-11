@@ -103,7 +103,7 @@
 | `winaero-tweaker` | Winaero Tweaker                             | Windows 7 to Windows 10          |
 | `winrar`       | WinRAR: file compressor and decompressor       | Windows XP to Windows 10         |
 | `winscp`       | WinSCP: FTP, SFTP and SSH client               | Windows 7 to Windows 10          |
-| `wlupdator     | WLUpdate: tool that allows you to install Ext. Kernel | Windows 2000 only         |
+| `wlupdator`    | WLUpdate: tool that allows you to install Ext. Kernel | Windows 2000 only         |
 | `xpmode`       | Windows XP Mode                                | Windows 7 only                   |
 
 ## Changelog
