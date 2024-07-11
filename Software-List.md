@@ -108,7 +108,16 @@
 
 ## Changelog
 
-Version 33 (7/7/2024) (Current):
+Version 34 (10/7/2024) (Current):
+- Updated Chromium to version 126
+- Updated Firefox to version 128 and Firefox ESR to version 115.13.0
+- Updated K-Lite Codec to version 18.45
+- Updated MPC-HC to version 2.3.2
+- Updated r3dfox to version 128
+- Updated Retroarch to version 1.19.1
+- Updated VLC to version 3.0.21
+
+Version 33 (7/7/2024):
 - Updated 7-zip to version 24.07
 - Updated K-Meleon to version 20240706
 - Updated NAPS2 to version 7.4.3
