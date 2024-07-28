@@ -41,7 +41,7 @@
 | `iexplore`     | Internet Explorer                              | Windows 2000 to Windows 7        |
 | `imdisk`       | ImDisk: mounts virtual disks                   | Windows 2000 to Windows 10       |
 | `inkscape`     | Inkscape: vector graphics editor               | Windows 2000 to Windows 10       |
-| `irfanview`    | IrfanView: image viewer                        | Windows XP to Windows 10         |
+| `irfanview`    | IrfanView: image viewer                        | Windows 2000 to Windows 10       |
 | `itunes`       | iTunes: audio player                           | Windows XP to Windows 10         |
 | `java`         | Java                                           | Windows 2000 to Windows 10       |
 | `k-lite-codec` | K-Lite Codec Pack                              | Windows XP to Windows 10         |
@@ -79,10 +79,12 @@
 | `python3`      | Python 3: programming language                 | Windows 2000 to Windows 10       |
 | `qbittorrent`  | qBitTorrent: torrent client                    | Windows 2000 to Windows 10       |
 | `r3dfox`       | r3dfox: Firefox fork for Windows 7 and 8.1     | Windows 7 to Windows 10          |
+| `r3dfox-esr`   | r3dfox ESR                                     | Windows Vista only               |
 | `retroarch`    | RetroArch: multi-emulator                      | Windows 2000 to Windows 10       |
 | `rufus`        | Rufus: creates bootable USB drives             | Windows XP to Windows 10         |
 | `scratch`      | Scratch: programming language with blocks      | Windows 2000 to Windows 10       |
 | `seamonkey`    | SeaMonkey: web browser and e-mail client       | Windows 2000 to Windows 10       |
+| `serpent`      | Serpent: web browser for Legacy Windows        | Windows Xp and Windows Vista     |
 | `sharex`       | ShareX: screenshot tool                        | Windows XP to Windows 10         |
 | `sumatrapdf`   | SumatraPDF: PDF reader                         | Windows 2000 to Windows 10       |
 | `supermium`    | Supermium: web browser for Legacy Windows      | Windows XP to Windows 8.1        |
@@ -108,7 +110,18 @@
 
 ## Changelog
 
-Version 34 (10/7/2024) (Current):
+Version 35 (27/7/2024) (Current):
+- Added IrfanView for Windows 2000
+- Added Serpent browser
+- Added r3dfox-esr for Windows Vista
+- Updated IrfanView to version 4.67
+- Updated K-Meleon to build 20240727
+- Updated New Moon to build 20240727
+- Updated Notepad++ to version 8.6.9
+- Updated OpenTTD to version 14.1
+- Updated r3dfox to version 128.0.2
+
+Version 34 (10/7/2024):
 - Updated Chromium to version 126
 - Updated Firefox to version 128 and Firefox ESR to version 115.13.0
 - Updated K-Lite Codec to version 18.45
