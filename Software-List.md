@@ -109,17 +109,37 @@
 | `xpmode`       | Windows XP Mode                                | Windows 7 only                   |
 
 ## Changelog
+### Abreviations:
+W2K: Windows 2000
 
-Version 35 (27/7/2024) (Current):
+WXP: Windows XP
+
+WV: Windows Vista
+
+W7: Windows 7
+
+W8: Windows 8/8.1
+
+W10: Windows 10/11
+
+### Versions:
+Version 36 (4/8/2024) (Current):
+- Updated Firefox to version 128.0.3 (W10)
+- Updated Python to version 3.12.4 (W8/10)
+- Updated r3dfox to version 128.0.3 (W7 to W10) and r3dfox-esr to version 115.13.0 (Vista only)
+- Updated Rufus to version 4.5 (W8/W10)
+- Updated Thunderbird to version 128.0.1 (W10) and 115.13.0 (W7/W8)
+
+Version 35 (27/7/2024):
 - Added IrfanView for Windows 2000
 - Added Serpent browser
 - Added r3dfox-esr for Windows Vista
 - Updated IrfanView to version 4.67
 - Updated K-Meleon to build 20240727
 - Updated New Moon to build 20240727
-- Updated Notepad++ to version 8.6.9
-- Updated OpenTTD to version 14.1
-- Updated r3dfox to version 128.0.2
+- Updated Notepad++ to version 8.6.9 (WV-W10)
+- Updated OpenTTD to version 14.1 (W7-W10)
+- Updated r3dfox to version 128.0.2 (WV-W8)
 
 Version 34 (10/7/2024):
 - Updated Chromium to version 126
