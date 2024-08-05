@@ -129,6 +129,7 @@ Version 36 (4/8/2024) (Current):
 - Updated r3dfox to version 128.0.3 (W7 to W10) and r3dfox-esr to version 115.13.0 (Vista only)
 - Updated Rufus to version 4.5 (W8/W10)
 - Updated Thunderbird to version 128.0.1 (W10) and 115.13.0 (W7/W8)
+- Update 5/8: Downgraded VLC to version 3.0.20 on Windows XP due to an issue
 
 Version 35 (27/7/2024):
 - Added IrfanView for Windows 2000
