@@ -123,7 +123,16 @@ W8: Windows 8/8.1
 W10: Windows 10/11
 
 ### Versions:
-Version 36 (4/8/2024) (Current):
+
+Version 37 (18/8/2024) (Current):
+- Updated Firefox to version 129.0.1 and Firefox ESR to version 128.1.0 (W10)
+- Updated Firefox to version 115.14.0 (W7/W8)
+- Updated Java to version 8u421 (W7 to W10)
+- Updated K-Meleon to build 20240817 (WXP to W10)
+- Updated MPC-HC to version 2.3.4 (W7 to W10)
+- Updated r3dfox to version 129.0.1 (WV to W10)
+
+Version 36 (4/8/2024):
 - Updated Firefox to version 128.0.3 (W10)
 - Updated Python to version 3.12.4 (W8/10)
 - Updated r3dfox to version 128.0.3 (W7 to W10) and r3dfox-esr to version 115.13.0 (Vista only)
