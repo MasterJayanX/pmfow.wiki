@@ -45,7 +45,7 @@
 | `itunes`       | iTunes: audio player                           | Windows XP to Windows 10         |
 | `java`         | Java                                           | Windows 2000 to Windows 10       |
 | `k-lite-codec` | K-Lite Codec Pack                              | Windows XP to Windows 10         |
-| `k-meleon`     | K-Meleon: web browser                          | Windows XP to Windows 10         |
+| `k-meleon`     | K-Meleon: web browser                          | Windows 2000 to Windows 10       |
 | `kodi`         | Kodi: Media Center Tool                        | Windows 7 to Windows 10          |
 | `krita`        | Krita: drawing tool                            | Windows 7 to Windows 10          |
 | `legacyupdate` | Legacy Update: Windows Update for Legacy Windows | Windows 2000 to Windows 8      |
@@ -124,7 +124,17 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 37 (18/8/2024) (Current):
+Version 38 (7/9/2024) (Current):
+- Added K-Meleon for Windows 2000
+- Updated 7-zip to version 24.08
+- Updated CPU-Z to version 2.10 (W7-W10)
+- Updated K-Meleon to build 20240907
+- Updated NAPS2 to version 7.5.1 (W7-W10)
+- Updated Pale Moon to version 33.3.0 (W7-W10)
+- Updated r3dfox to version 129.0.2
+- Updated Supermium to version 126
+
+Version 37 (18/8/2024):
 - Updated Firefox to version 129.0.1 and Firefox ESR to version 128.1.0 (W10)
 - Updated Firefox to version 115.14.0 (W7/W8)
 - Updated Java to version 8u421 (W7 to W10)
