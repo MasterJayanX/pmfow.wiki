@@ -10,8 +10,9 @@ These are the things that planned in short and long term.
 | Support for silent installers | ✅ | 0.3.0-beta |
 | Config file | ✅ | 0.3.0-beta |
 | Correct detection of Windows 8.1 and later versions | ✅ | 0.2.2 / 0.3.0-rc1 |
-| Creating log files | ✅ | 0.3.0-rc2 |
+| Support for log files | ✅ | 0.3.0-rc2 |
 | Full ReactOS support | ❌ | 0.4.0 at the latest |
 | Allowing to install multiple apps at once | ❌ | 0.4.0 |
 | Adding LTS releases | ❌ | 0.4.0 |
+| Adding Makefile | ❌ | 0.5.0 at the latest |
 | Switching to json files for app "repositories" | ❌ | 1.0 |
