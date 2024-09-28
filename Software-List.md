@@ -64,6 +64,7 @@
 | `nlite`        | nLite                                          | Windows XP to Windows 7          |
 | `notepad++`    | Notepad++: text editor                         | Windows XP to Windows 10         |
 | `noto-emoji`   | Noto Emoji: font for Thorium Legacy.           | Windows XP to Windows 8.1        |
+| `obsidian`     | Obsidian: text editor                          | Windows 7 to Windows 10          |
 | `obs-studio`   | OBS Studio: video and streaming tool           | Windows 7 to Windows 10          |
 | `oneclickappinstaller` | OneClickAppInstaller                   | Windows 7 to Windows 10          |
 | `onecoreapi`   | OneCore API                                    | Windows XP only                  |
@@ -124,7 +125,19 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 38 (7/9/2024) (Current):
+Version 39 (28/9/2024) (Current):
+- Added Obsidian
+- Updated K-Meleon to build 20240928
+- Updated LibreOffice to version 24.8.2 (W7-W10)
+- Updated New Moon to build 20240928 (WXP-WV)
+- Updated OBS Studio to version 30.2.3 (W10)
+- Updated qbittorrent to version 4.6.7 (W10)
+- Updated Serpent to build 20240928 (WXP-WV)
+- Updated Supermium to version 126-r3 (WXP-W8)
+- Updated Tor to version 13.5.5 (W10)
+- Updated WinRAR to version 7.01 (W7-W10)
+
+Version 38 (7/9/2024):
 - Added K-Meleon for Windows 2000
 - Updated 7-zip to version 24.08
 - Updated CPU-Z to version 2.10 (W7-W10)
