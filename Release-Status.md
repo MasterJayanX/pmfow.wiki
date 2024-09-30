@@ -1,6 +1,6 @@
 | Release branch | Latest release | Codename* | Status       | First stable release date | Latest release date | End of Support |
 | -------------- | -------------- | -------- | ------------  | ------------------------ | ------------------- | -------------- |
-| 0.3.x          | 0.3.0          | Adora    | Stable        | July 7th 2024 (0.3.0) | July 7th 2024 | Undefined |
+| 0.3.x          | 0.3.1          | Adora    | Stable        | July 7th 2024 (0.3.0) | September 30th 2024 | Undefined |
 | 0.2.x          | 0.2.2          | Adora    | Extended Support | February 9th 2024 (0.2.0) | March 6th 2024 | August 31st 2024 |
 | 0.1.x          | 0.1.5          | None     | Discontinued  | January 8th 2024 (0.1.0) | January 22nd 2024 | March 31st 2024 |
 
@@ -16,6 +16,13 @@ Meaning of each status:
 
 # History of changes and new releases:
 Note: Any releases marked as deprecated are releases that you should no longer use because they are old and there are newer and more stable and reliable releases. The oldest release that is still safe to use currently is version 0.2.0 (released on Feb. 9 2024).
+
+30/9/2024:
+- Released 0.3.1
+- Marked releases 0.2.1 and 0.2.2 as Deprecated.
+
+31/8/2024:
+- Ended support for 0.2.x.
 
 7/7/2024:
 - Released 0.3.0
