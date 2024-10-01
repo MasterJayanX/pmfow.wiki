@@ -14,5 +14,5 @@ These are the things that planned in short and long term.
 | Full ReactOS support | ❌ | 0.4.0 at the latest |
 | Allowing to install multiple apps at once | ❌ | 0.4.0 |
 | Adding LTS releases | ❌ | 0.4.0 |
-| Adding Makefile | ❌ | 0.5.0 at the latest |
+| Adding Makefile | ❌ | 0.5.0 |
 | Switching to json files for app "repositories" | ❌ | 1.0 |
