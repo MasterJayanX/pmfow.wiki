@@ -101,7 +101,6 @@
 | `vlc`          | VLC Media Player                               | Windows 2000 to Windows 10       |
 | `vscode`       | Visual Studio Code: text editor                | Windows 7 to Windows 10          |
 | `vscodium`     | VSCodium: alternative to VSCode                | Windows 7 to Windows 10          |
-| `vxkex`        | VxKex                                          | Windows 7 only                   |
 | `waterfox`     | Waterfox: web browser                          | Windows 7 to Windows 10 (64-bit only) |
 | `winaero-tweaker` | Winaero Tweaker                             | Windows 7 to Windows 10          |
 | `winrar`       | WinRAR: file compressor and decompressor       | Windows XP to Windows 10         |
@@ -125,7 +124,20 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 39 (28/9/2024) (Current):
+Version 40 (21/10/2024) (Current):
+- Finally removed VxKex because it's no longer available (W7)
+- Updated Firefox to version 131 and 128.3.1 ESR (W10)
+- Updated Firefox ESR to version 115.16.1 (W7-W8)
+- Updated K-Meleon to build 20241012 (WXP-W10)
+- Updated Kodi to version 21.1 (W10)
+- Updated Legacy Update to version 1.10 (WXP-W8)
+- Updated MPC-HC to version 2.3.6.21 (W7-W10)
+- Updated Notepad++ to version 8.7 (WV-W10)
+- Updated Pale Moon to version 33.4.1 (W7-W10)
+- Updated r3dfox to version 130 (WV-W10)
+- Updated Supermium to version 126-r4 (WXP-W10)
+
+Version 39 (28/9/2024):
 - Added Obsidian
 - Updated K-Meleon to build 20240928
 - Updated LibreOffice to version 24.8.2 (W7-W10)
