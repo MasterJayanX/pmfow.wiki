@@ -79,8 +79,8 @@
 | `python`       | Python 2: programming language                 | Windows 2000 to Windows Vista    |
 | `python3`      | Python 3: programming language                 | Windows 2000 to Windows 10       |
 | `qbittorrent`  | qBitTorrent: torrent client                    | Windows 2000 to Windows 10       |
-| `r3dfox`       | r3dfox: Firefox fork for Windows 7 and 8.1     | Windows 7 to Windows 10          |
-| `r3dfox-esr`   | r3dfox ESR                                     | Windows Vista only               |
+| `r3dfox`       | r3dfox: Firefox fork for Windows 7 and 8.1     | Windows Vista to Windows 10      |
+| `r3dfox-esr`   | r3dfox ESR                                     | Windows Vista to Windows 8       |
 | `retroarch`    | RetroArch: multi-emulator                      | Windows 2000 to Windows 10       |
 | `rufus`        | Rufus: creates bootable USB drives             | Windows XP to Windows 10         |
 | `scratch`      | Scratch: programming language with blocks      | Windows 2000 to Windows 10       |
@@ -124,7 +124,20 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 40 (21/10/2024) (Current):
+Version 41 (30/11/2024) (Current):
+- Added K-Lite Standard Pack
+- Added r3dfox-esr for Windows 7 and 8
+- Updated 7-zip to version 24.09 (W2K-W10)
+- Updated Bleachbit to version 4.6.2 (W7-W10)
+- Updated K-Lite Codec to version 18.70 (W7-W10)
+- Updated MPC-HC to version 2.3.8 (W7-W10)
+- Updated New Moon to build 20241130 (WXP-WV)
+- Updated Notepad++ to version 8.7.2 (WV-W10)
+- Updated r3dfox to version 132-rc2 and r3dfox ESR to version 128 (WV-W8)
+- Updated Serpent to build 20241130 (WXP-WV)
+- Updated Supermium to version 126-r5 (WXP-W8)
+
+Version 40 (21/10/2024):
 - Finally removed VxKex because it's no longer available (W7)
 - Updated Firefox to version 131 and 128.3.1 ESR (W10)
 - Updated Firefox ESR to version 115.16.1 (W7-W8)
