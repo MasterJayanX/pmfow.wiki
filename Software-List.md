@@ -44,7 +44,8 @@
 | `irfanview`    | IrfanView: image viewer                        | Windows 2000 to Windows 10       |
 | `itunes`       | iTunes: audio player                           | Windows XP to Windows 10         |
 | `java`         | Java                                           | Windows 2000 to Windows 10       |
-| `k-lite-codec` | K-Lite Codec Pack                              | Windows XP to Windows 10         |
+| `k-lite-codec` | K-Lite Codec Pack Basic                        | Windows XP to Windows 10         |
+| `k-lite-standard` | K-Lite Codec Pack Standard                  | Windows XP to Windows 10         |
 | `k-meleon`     | K-Meleon: web browser                          | Windows 2000 to Windows 10       |
 | `kodi`         | Kodi: Media Center Tool                        | Windows 7 to Windows 10          |
 | `krita`        | Krita: drawing tool                            | Windows 7 to Windows 10          |
