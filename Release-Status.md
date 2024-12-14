@@ -16,7 +16,10 @@ Meaning of each status:
 - Not released: No releases have been made for this branch yet.
 
 # History of changes and new releases:
-Note: Any releases marked as deprecated are releases that you should no longer use because they are old and there are newer and more stable and reliable releases. The oldest release that is still safe to use currently is version 0.2.0 (released on Feb. 9 2024).
+Note: Any releases marked as deprecated are releases that you should no longer use because they are old and there are newer and more stable and reliable releases.
+
+13/12/2024:
+- Released 0.3.2
 
 30/9/2024:
 - Released 0.3.1
