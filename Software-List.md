@@ -53,6 +53,7 @@
 | `libreoffice`  | LibreOffice: Office suite                      | Windows 2000 to Windows 10       |
 | `librewolf`    | LibreWolf: private web browser                 | Windows 7 to Windows 10          |
 | `lightshot`    | Lightshot: screenshot tool                     | Windows XP to Windows 10         |
+| `mailnews`     | MailNews: e-mail client                        | Windows XP and Vista             |
 | `mGBA`         | mGBA: Gameboy Advance emulator                 | Windows Vista to Windows 10      |
 | `mpc-be`       | Media Player Classic Black Edition (MPC-BE)    | Windows 7 to Windows 10          |
 | `mpc-hc`       | Media Player Classic Home Cinema (MPC-HC)      | Windows XP to Windows 10         |
@@ -61,7 +62,7 @@
 | `mypal`        | Mypal 29.3.0: web browser                      | Windows XP and Windows Vista     |
 | `mypal68`      | Mypal 68.13.1: web browser                     | Windows XP and Windows Vista     |
 | `naps2`        | NAPS2: PDF scanner                             | Windows XP to Windows 10         |
-| `new-moon`     | New Moon: web browser                          | Windows XP and Windows Vista     |
+| `new-moon`     | New Moon: fork of Pale Moon for XP             | Windows 2000 to Windows Vista    |
 | `nlite`        | nLite                                          | Windows XP to Windows 7          |
 | `notepad++`    | Notepad++: text editor                         | Windows XP to Windows 10         |
 | `noto-emoji`   | Noto Emoji: font for Thorium Legacy.           | Windows XP to Windows 8.1        |
@@ -124,6 +125,16 @@ W8: Windows 8/8.1
 W10: Windows 10/11
 
 ### Versions:
+
+Version 43 (3/1/2025):
+- Added MailNews (WXP-WV)
+- Added New Moon for Windows 2000
+- Updated K-Meleon to build 20241221 (WXP-W10)
+- Updated MPC-HC to version 2.3.9 (W7-W10)
+- Updated New Moon and Serpent to build 20241228 (WXP-WV)
+- Updated OneCore API to version 4.0.0 (WXP)
+- Updated ShareX to version 16.1.0 (W7-W10)
+- Updated Supermium to version 126-r6 (WXP-W8)
 
 Version 42 (11/12/2024):
 - Updated BlenderCompat to version 4.3.0
