@@ -125,7 +125,14 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 41 (30/11/2024) (Current):
+Version 42 (11/12/2024):
+- Updated BlenderCompat to version 4.3.0
+- Updated Everything to version 1.4.1.1026
+- Updated mGBA to version 0.10.4
+- Updated NAPS2 to version 7.5.2
+- Updated PeaZip to version 10.1.0
+
+Version 41 (30/11/2024):
 - Added K-Lite Standard Pack
 - Added r3dfox-esr for Windows 7 and 8
 - Updated 7-zip to version 24.09 (W2K-W10)
