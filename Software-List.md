@@ -1,7 +1,5 @@
 # Software List
 
-Sure, I'll continue filling in the missing download links:
-
 | Software       | Description                                    | Operating Systems                | Download Link |
 |----------------|------------------------------------------------|----------------------------------|---------------|
 | `7-zip`        | 7-zip: file compressor and decompressor        | Windows 2000 to Windows 10       | [Link](https://www.7-zip.org) |
@@ -110,7 +108,7 @@ Sure, I'll continue filling in the missing download links:
 | `winaero-tweaker` | Winaero Tweaker                             | Windows 7 to Windows 10          | [Link](https://winaero.com/winaero-tweaker) |
 | `winrar`       | WinRAR: file compressor and decompressor       | Windows XP to Windows 10         | [Link](https://www.win-rar.com) |
 | `winscp`       | WinSCP: FTP, SFTP and SSH client               | Windows 7 to Windows 10          | [Link](https://winscp.net) |
-| `wlupdator`    | WLUpdate: tool that allows you to install Ext. | Windows 2000 only                | |
+| `wlupdator`    | WLUpdate: tool that allows you to install Ext. | Windows 2000 only                | [Link](https://win2k.org/wlu/wluen.htm) |
 | `xpmode`       | Windows XP Mode                                | Windows 7 only                   | |
 
 ## Changelog
