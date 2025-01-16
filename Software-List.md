@@ -7,6 +7,7 @@
 | `arduino`      | Arduino IDE                                    | Windows 2000 to Windows 10       | [Link](https://www.arduino.cc/en/software) |
 | `audacity`     | Audacity: audio editor                         | Windows 2000 to Windows 10       | [Link](https://www.audacityteam.org) |
 | `balenaetcher` | balenaEtcher: creates bootable drives          | Windows 7 to Windows 10          | [Link](https://www.balena.io/etcher) |
+| `basilisk`     | Basilisk: web browser                          | Windows 7 to Windows 10          | [Link](https://www.basilisk-browser.org/download.html) |
 | `bcuninstaller`| Bulk Crap Uninstaller                          | Windows XP to Windows 10         | [Link](https://www.bcuninstaller.com) |
 | `bitwarden`    | Bitwarden: password manager                    | Windows 7 to Windows 10          | [Link](https://bitwarden.com) |
 | `bleachbit`    | BleachBit: deletes unnecessary files from your system | Windows 7 to Windows 10   | [Link](https://www.bleachbit.org) |
@@ -34,6 +35,7 @@
 | `filezilla`    | Filezilla: FTP client                          | Windows 7 to Windows 10          | [Link](https://filezilla-project.org) |
 | `firefox`      | Firefox: web browser                           | Windows 2000 to Windows 10       | [Link](https://www.mozilla.org/firefox) |
 | `firefox-esr`  | Firefox ESR (Extended Support Release)         | Windows 2000 and Windows 10      | [Link](https://www.mozilla.org/firefox/enterprise) |
+| `floorp`       | Floorp: Firefox-based browser                  | Windows 7 to Windows 10          | [Link](https://floorp.app/en/download) |
 | `foobar2000`   | foobar2000: audio player                       | Windows XP to Windows 10         | [Link](https://www.foobar2000.org) |
 | `freedownloadmanager` | Free Download Manager                   | Windows XP to Windows 10         | [Link](https://www.freedownloadmanager.org) |
 | `gimp`         | GIMP: image editor                             | Windows XP to Windows 10         | [Link](https://www.gimp.org) |
@@ -127,7 +129,15 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 44 (10/1/2025) (Current):
+Version 45 (15/1/2025) (Current):
+- Added Floorp and Basilisk (W7-W10)
+- Updated Chromium to version 131 (W10)
+- Updated Firefox to version 134 and Firefox ESR to version 128.6.0 (W10)
+- Updated MailNews, New Moon and Serpent to build 20250111 (WXP-WV)
+- Updated Notepad++ to version 8.7.5 (WV-W10)
+- Updated OBS Studio to version 31.0.0 (W10)
+
+Version 44 (10/1/2025):
 - Added VBA-M (WXP-W10)
 - Updated K-Lite Codec Pack to version 18.75 (W7-W10)
 - Updated r3dfox ESR to version 128.6.0 (WV-W8)
