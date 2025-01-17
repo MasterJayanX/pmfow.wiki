@@ -1,7 +1,7 @@
 | Release branch | Type of branch | Latest release | Codename* | Status       | First stable release date | Latest release date | End of Support |
 | --------------| --------------- | -------------- | -------- | ------------  | ------------------------ | ------------------- | -------------- |
-| 0.4.x         | LTS             | None yet       | Benjamin | Not released  | None                     | None                | Not defined
-| 0.3.x         | Standard        | 0.3.1          | Adora    | Stable        | July 7th 2024 (0.3.0) | December 13th 2024 | January 31st 2025 |
+| 0.4.x         | LTS             | 0.4.0          | Benjamin | Stable        | January 17th 2025 (0.4.0) | January 17th 2025 | January 2027 |
+| 0.3.x         | Standard        | 0.3.1          | Adora    | Discontinued  | July 7th 2024 (0.3.0) | December 13th 2024 | January 17th 2025 |
 | 0.2.x         | Standard        | 0.2.2          | Adora    | Discontinued  | February 9th 2024 (0.2.0) | March 6th 2024 | August 31st 2024 |
 | 0.1.x         | Standard        | 0.1.5          | None     | Discontinued  | January 8th 2024 (0.1.0) | January 22nd 2024 | March 31st 2024 |
 
@@ -18,11 +18,19 @@ Meaning of each status:
 # History of changes and new releases:
 Note: Any releases marked as deprecated are releases that you should no longer use because they are old and there are newer and more stable and reliable releases.
 
+17/01/2025:
+- Released 0.4.0.
+- Ended support for 0.3.x.
+
+16/01/2025:
+- Marked version 0.3.0 as deprecated.
+- Removed downloads for every beta/development release so far.
+
 13/12/2024:
-- Released 0.3.2
+- Released 0.3.2.
 
 30/9/2024:
-- Released 0.3.1
+- Released 0.3.1.
 - Marked releases 0.2.1 and 0.2.2 as Deprecated.
 
 31/8/2024:
@@ -45,5 +53,3 @@ Note: Any releases marked as deprecated are releases that you should no longer u
 
 12/3/2024:
 - Released 0.3.0-rc1.
-
-Earlier dates coming soon...
