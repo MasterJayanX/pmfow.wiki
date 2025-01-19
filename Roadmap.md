@@ -12,9 +12,9 @@ These are the things that planned in short and long term.
 | Correct detection of Windows 8.1 and later versions | ✅ | 0.2.2 / 0.3.0-rc1 |
 | Support for log files | ✅ | 0.3.0-rc2 |
 | Full ReactOS support | ❌ | 0.4.x at the latest (partial support since 0.3.0) |
-| Allowing to install multiple apps at once | ❌ | 0.4.0 |
-| Adding LTS releases | ❌ | 0.4.0 |
-| Hiding Wget's "unnecessary" information | ❌ | 0.4.0|
+| Allowing to install multiple apps at once | ✅ | 0.4.0 |
+| Adding LTS releases | ✅ | 0.4.0 |
+| Hiding Wget's "unnecessary" information | ✅ | 0.4.0|
 | Adding Makefile | ❌ | 0.5.0 |
 | Switching to json files for app "repositories" | ❌ | 1.0 |
-| Showing extra data for each app | ❌ | 1.0 |
+| Showing extra data for each app, such as the version and its full name | ❌ | 1.0 |
