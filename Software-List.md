@@ -80,6 +80,7 @@
 | `peazip`       | PeaZip: file compressor and decompressor       | Windows 2000 to Windows 10       | [Link](https://peazip.github.io) |
 | `pidgin`       | Pidgin: chat client                            | Windows 2000 to Windows 10       | [Link](https://pidgin.im) |
 | `playnite`     | Playnite: game launcher                        | Windows 7 to Windows 10          | [Link](https://playnite.link) |
+| `putty`        | PuTTY: SSH client                              | Windows 2000 to Windows 10       | [Link](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) |
 | `python`       | Python 2: programming language                 | Windows 2000 to Windows Vista    | [Link](https://www.python.org/downloads/release/python-2718) |
 | `python3`      | Python 3: programming language                 | Windows 2000 to Windows 10       | [Link](https://www.python.org) |
 | `qbittorrent`  | qBitTorrent: torrent client                    | Windows 2000 to Windows 10       | [Link](https://www.qbittorrent.org) |
@@ -91,6 +92,7 @@
 | `seamonkey`    | SeaMonkey: web browser and e-mail client       | Windows 2000 to Windows 10       | [Link](https://www.seamonkey-project.org) |
 | `serpent`      | Serpent: web browser for Legacy Windows        | Windows XP and Windows Vista     | [Link](https://github.com/roytam1/UXP) |
 | `sharex`       | ShareX: screenshot tool                        | Windows XP to Windows 10         | [Link](https://getsharex.com) |
+| `snes9x`       | Snes9x: SNES emulator                          | Windows XP to Windows 10         | [Link](https://www.snes9x.com/downloads.php) |
 | `sumatrapdf`   | SumatraPDF: PDF reader                         | Windows 2000 to Windows 10       | [Link](https://www.sumatrapdfreader.org/free-pdf-reader.html) |
 | `supermium`    | Supermium: web browser for Legacy Windows      | Windows XP to Windows 8.1        | [Link](https://github.com/Feodor2/Supermium) |
 | `thorium`      | Thorium: Chromium-based browser                | Windows XP to Windows 10         | [Link](https://thorium.rocks) |
@@ -129,7 +131,18 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 45 (15/1/2025) (Current):
+Version 46 (25/1/2025) (Current):
+- Added PuTTY and Snes9x
+- Updated MPC-BE to version 1.8.2 (W7-W10)
+- Updated MailNews, New Moon and Serpent to build 20250125 (WXP-WV)
+- Updated Mypal68 to version 68.14.6b (WXP-WV)
+- Updated Paint.NET to version 5.1.2 (W10)
+- Updated Pale Moon to version 33.5.1 (W7-W10)
+- Updated SeaMonkey to version 2.53.20 (W7-W10)
+- Updated Supermium to version 126-r7 (WXP-W10)
+- Updated Thunderbird to version 115.18.0 (W7-W8) and 128.6.0 (W10)
+
+Version 45 (15/1/2025):
 - Added Floorp and Basilisk (W7-W10)
 - Updated Chromium to version 131 (W10)
 - Updated Firefox to version 134 and Firefox ESR to version 128.6.0 (W10)
