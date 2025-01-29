@@ -55,7 +55,7 @@
 | `libreoffice`  | LibreOffice: Office suite                      | Windows 2000 to Windows 10       | [Link](https://www.libreoffice.org) |
 | `librewolf`    | LibreWolf: private web browser                 | Windows 7 to Windows 10          | [Link](https://librewolf.net) |
 | `lightshot`    | Lightshot: screenshot tool                     | Windows XP to Windows 10         | [Link](https://app.prntscr.com) |
-| `mailnews`     | MailNews: e-mail client                        | Windows XP and Vista             | [Link](https://mailnews.github.io) |
+| `mailnews`     | MailNews: e-mail client                        | Windows XP and Vista             | [Link](https://github.com/roytam1/UXP) |
 | `mGBA`         | mGBA: Gameboy Advance emulator                 | Windows Vista to Windows 10      | [Link](https://mgba.io) |
 | `mpc-be`       | Media Player Classic Black Edition (MPC-BE)    | Windows 7 to Windows 10          | [Link](https://sourceforge.net/projects/mpcbe/) |
 | `mpc-hc`       | Media Player Classic Home Cinema (MPC-HC)      | Windows XP to Windows 10         | [Link](https://mpc-hc.org) |
@@ -113,7 +113,6 @@
 | `winrar`       | WinRAR: file compressor and decompressor       | Windows XP to Windows 10         | [Link](https://www.win-rar.com) |
 | `winscp`       | WinSCP: FTP, SFTP and SSH client               | Windows 7 to Windows 10          | [Link](https://winscp.net) |
 | `wlupdator`    | WLUpdate: tool that allows you to install Ext. | Windows 2000 only                | [Link](https://win2k.org/wlu/wluen.htm) |
-| `xpmode`       | Windows XP Mode                                | Windows 7 only                   | |
 
 ## Changelog
 ### Abreviations:
