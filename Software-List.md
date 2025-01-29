@@ -58,11 +58,11 @@
 | `mailnews`     | MailNews: e-mail client                        | Windows XP and Vista             | [Link](https://github.com/roytam1/UXP) |
 | `mGBA`         | mGBA: Gameboy Advance emulator                 | Windows Vista to Windows 10      | [Link](https://mgba.io) |
 | `mpc-be`       | Media Player Classic Black Edition (MPC-BE)    | Windows 7 to Windows 10          | [Link](https://sourceforge.net/projects/mpcbe/) |
-| `mpc-hc`       | Media Player Classic Home Cinema (MPC-HC)      | Windows XP to Windows 10         | [Link](https://mpc-hc.org) |
+| `mpc-hc`       | Media Player Classic Home Cinema (MPC-HC)      | Windows XP to Windows 10         | [Link](https://github.com/clsid2/mpc-hc/releases) |
 | `mpv`          | mpv: Media Player                              | Windows 7 to Windows 10          | [Link](https://mpv.io) |
 | `multimc`      | MultiMC: open source Minecraft Launcher        | Windows XP to Windows 10         | [Link](https://multimc.org) |
-| `mypal`        | Mypal 29.3.0: web browser                      | Windows XP and Windows Vista     | [Link](https://github.com/Feodor2/Mypal) |
-| `mypal68`      | Mypal 68.13.1: web browser                     | Windows XP and Windows Vista     | [Link](https://github.com/Feodor2/Mypal68) |
+| `mypal`        | Mypal 29.3.0: web browser                      | Windows XP and Windows Vista     | [Link](https://www.mypal-browser.org/download.html) |
+| `mypal68`      | Mypal 68.x: web browser                        | Windows XP and Windows Vista     | [Link](https://github.com/Feodor2/Mypal68) |
 | `naps2`        | NAPS2: PDF scanner                             | Windows XP to Windows 10         | [Link](https://www.naps2.com) |
 | `new-moon`     | New Moon: fork of Pale Moon for XP             | Windows 2000 to Windows Vista    | [Link](https://github.com/roytam1/UXP) |
 | `nlite`        | nLite                                          | Windows XP to Windows 7          | [Link](https://www.nliteos.com) |
@@ -84,8 +84,8 @@
 | `python`       | Python 2: programming language                 | Windows 2000 to Windows Vista    | [Link](https://www.python.org/downloads/release/python-2718) |
 | `python3`      | Python 3: programming language                 | Windows 2000 to Windows 10       | [Link](https://www.python.org) |
 | `qbittorrent`  | qBitTorrent: torrent client                    | Windows 2000 to Windows 10       | [Link](https://www.qbittorrent.org) |
-| `r3dfox`       | r3dfox: Firefox fork for Windows 7 and 8.1     | Windows Vista to Windows 10      | [Link](https://github.com/r3dfox/r3dfox) |
-| `r3dfox-esr`   | r3dfox ESR                                     | Windows Vista to Windows 8       | [Link](https://github.com/r3dfox/r3dfox) |
+| `r3dfox`       | r3dfox: Firefox fork for Windows 7 and 8.1     | Windows Vista to Windows 10      | [Link](https://eclipse.cx/projects/r3dfox) |
+| `r3dfox-esr`   | r3dfox ESR                                     | Windows Vista to Windows 8       | [Link](https://eclipse.cx/projects/r3dfox) |
 | `retroarch`    | RetroArch: multi-emulator                      | Windows 2000 to Windows 10       | [Link](https://www.retroarch.com) |
 | `rufus`        | Rufus: creates bootable USB drives             | Windows XP to Windows 10         | [Link](https://rufus.ie) |
 | `scratch`      | Scratch: programming language with blocks      | Windows 2000 to Windows 10       | [Link](https://scratch.mit.edu) |
@@ -94,7 +94,7 @@
 | `sharex`       | ShareX: screenshot tool                        | Windows XP to Windows 10         | [Link](https://getsharex.com) |
 | `snes9x`       | Snes9x: SNES emulator                          | Windows XP to Windows 10         | [Link](https://www.snes9x.com/downloads.php) |
 | `sumatrapdf`   | SumatraPDF: PDF reader                         | Windows 2000 to Windows 10       | [Link](https://www.sumatrapdfreader.org/free-pdf-reader.html) |
-| `supermium`    | Supermium: web browser for Legacy Windows      | Windows XP to Windows 8.1        | [Link](https://github.com/Feodor2/Supermium) |
+| `supermium`    | Supermium: web browser for Legacy Windows      | Windows XP to Windows 8.1        | [Link](https://win32subsystem.live/supermium/) |
 | `thorium`      | Thorium: Chromium-based browser                | Windows XP to Windows 10         | [Link](https://thorium.rocks) |
 | `thorium-sse3` | Thorium for SSE3-capable CPUs                  | Windows 7 to Windows 10 (64-bit) | [Link](https://thorium.rocks) |
 | `thorium-sse2` | Thorium for SSE2-capable CPUs                  | Windows 7 to Windows 10 (32-bit) | [Link](https://thorium.rocks) |
