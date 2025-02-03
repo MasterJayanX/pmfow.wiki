@@ -46,6 +46,7 @@
 | `irfanview`    | IrfanView: image viewer                        | Windows 2000 to Windows 10       | [Link](https://www.irfanview.com) |
 | `itunes`       | iTunes: audio player                           | Windows XP to Windows 10         | [Link](https://www.apple.com/itunes) |
 | `java`         | Java                                           | Windows 2000 to Windows 10       | [Link](https://www.java.com) |
+| `keepass`      | KeePass: password manager                      | Windows 2000 to Windows 10       | [Link](https://keepass.info) |
 | `k-lite-codec` | K-Lite Codec Pack Basic                        | Windows XP to Windows 10         | [Link](https://codecguide.com/download_k-lite_codec_pack_basic.htm) |
 | `k-lite-standard` | K-Lite Codec Pack Standard                  | Windows XP to Windows 10         | [Link](https://codecguide.com/download_k-lite_codec_pack_standard.htm) |
 | `k-meleon`     | K-Meleon: web browser                          | Windows 2000 to Windows 10       | [Link](http://kmeleonbrowser.org) |
@@ -64,7 +65,7 @@
 | `mypal`        | Mypal 29.3.0: web browser                      | Windows XP and Windows Vista     | [Link](https://www.mypal-browser.org/download.html) |
 | `mypal68`      | Mypal 68.x: web browser                        | Windows XP and Windows Vista     | [Link](https://github.com/Feodor2/Mypal68) |
 | `naps2`        | NAPS2: PDF scanner                             | Windows XP to Windows 10         | [Link](https://www.naps2.com) |
-| `new-moon`     | New Moon: fork of Pale Moon for XP             | Windows 2000 to Windows Vista    | [Link](https://github.com/roytam1/UXP) |
+| `newmoon`     | New Moon: fork of Pale Moon for XP             | Windows 2000 to Windows Vista    | [Link](https://github.com/roytam1/UXP) |
 | `nlite`        | nLite                                          | Windows XP to Windows 7          | [Link](https://www.nliteos.com) |
 | `notepad++`    | Notepad++: text editor                         | Windows XP to Windows 10         | [Link](https://notepad-plus-plus.org) |
 | `noto-emoji`   | Noto Emoji: font for Thorium Legacy.           | Windows XP to Windows 8.1        | [Link](https://thorium.rocks) |
@@ -76,7 +77,7 @@
 | `open-shell`   | Open-Shell                                     | Windows 7 to Windows 10          | [Link](https://open-shell.github.io/Open-Shell-Menu) |
 | `openttd`      | OpenTTD: Simulation game                       | Windows 2000 to Windows 10       | [Link](https://www.openttd.org) |
 | `paint.net`    | Paint.NET: image editor                        | Windows XP to Windows 10         | [Link](https://www.getpaint.net) |
-| `pale-moon`    | Pale Moon: web browser                         | Windows 7 to Windows 10          | [Link](https://www.palemoon.org) |
+| `palemoon`    | Pale Moon: web browser                         | Windows 7 to Windows 10          | [Link](https://www.palemoon.org) |
 | `peazip`       | PeaZip: file compressor and decompressor       | Windows 2000 to Windows 10       | [Link](https://peazip.github.io) |
 | `pidgin`       | Pidgin: chat client                            | Windows 2000 to Windows 10       | [Link](https://pidgin.im) |
 | `playnite`     | Playnite: game launcher                        | Windows 7 to Windows 10          | [Link](https://playnite.link) |
@@ -130,7 +131,19 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 46 (25/1/2025) (Current):
+Version 47 (2/2/2025) (Current):
+- Added Keepass
+- Changed `pale-moon` and `new-moon` to `palemoon` and `newmoon` respectively.
+- Updated CPU-Z to version 2.13 (W7-W10)
+- Updated GIMP to version 2.10.38 (W7-W10)
+- Updated ImDisk to version 20241123 (W7-W10)
+- Updated LibreWolf to version 134 (W10)
+- Updated MailNews, New Moon and Serpent to build 20250201 (WXP-WV)
+- Updated Mypal68 to version 68.14.7b (WXP-WV)
+- Updated Notepad++ to version 8.7.6 (WV-W10)
+- Updated PeaZip to version 10.2.0 (W2K-W10)
+
+Version 46 (25/1/2025):
 - Added PuTTY and Snes9x
 - Updated MPC-BE to version 1.8.2 (W7-W10)
 - Updated MailNews, New Moon and Serpent to build 20250125 (WXP-WV)
