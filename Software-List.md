@@ -18,6 +18,7 @@
 | `cdburnerxp`   | CDBurnerXP                                     | Windows XP to Windows 10         | [Link](https://cdburnerxp.se) |
 | `chromium`     | Chromium: web browser                          | Windows XP to Windows 10         | [Link](https://chromium.woolyss.com) |
 | `chromium-nosync`| Chromium without Google account sync         | Windows 7 to Windows 10          | [Link](https://chromium.woolyss.com) |
+| `chromium-win7` | Unofficial fork of Chromium for Windows 7     | Windows 7 and 8                  | [Link](https://github.com/e3kskoy7wqk/Chromium-for-windows-7) |
 | `clamav`       | ClamAV: open source antivirus                  | Windows 7 to Windows 10          | [Link](https://www.clamav.net) |
 | `clamsentinel` | ClamSentinel: auto-scanner for ClamWin         | Windows 2000 to Windows 10       | [Link](http://clamsentinel.sourceforge.net) |
 | `clamwin`      | ClamWin: open source antivirus                 | Windows 2000 to Windows 10       | [Link](https://www.clamwin.com) |
@@ -34,7 +35,9 @@
 | `extended-kernel` | Extended Kernel                             | Windows 2000 only                | [Link](https://extendedkernel.com) |
 | `filezilla`    | Filezilla: FTP client                          | Windows 7 to Windows 10          | [Link](https://filezilla-project.org) |
 | `firefox`      | Firefox: web browser                           | Windows 2000 to Windows 10       | [Link](https://www.mozilla.org/firefox) |
+| `firefox-beta` | Firefox Beta                                   | Windows 10 only                  | [Link](https://www.mozilla.org/firefox/channel/desktop/) |
 | `firefox-esr`  | Firefox ESR (Extended Support Release)         | Windows 2000 and Windows 10      | [Link](https://www.mozilla.org/firefox/enterprise) |
+| `firefox-win7` | Unofficial fork of Firefox for Windows 7 (warning: it's in Chinese) | Windows 7 and 8 | [Link](https://github.com/e3kskoy7wqk/Firefox-for-windows-7) |
 | `floorp`       | Floorp: Firefox-based browser                  | Windows 7 to Windows 10          | [Link](https://floorp.app/en/download) |
 | `foobar2000`   | foobar2000: audio player                       | Windows XP to Windows 10         | [Link](https://www.foobar2000.org) |
 | `freedownloadmanager` | Free Download Manager                   | Windows XP to Windows 10         | [Link](https://www.freedownloadmanager.org) |
@@ -51,7 +54,7 @@
 | `k-lite-standard` | K-Lite Codec Pack Standard                  | Windows XP to Windows 10         | [Link](https://codecguide.com/download_k-lite_codec_pack_standard.htm) |
 | `k-meleon`     | K-Meleon: web browser                          | Windows 2000 to Windows 10       | [Link](http://kmeleonbrowser.org) |
 | `kodi`         | Kodi: Media Center Tool                        | Windows 7 to Windows 10          | [Link](https://kodi.tv) |
-| `krita`        | Krita: drawing tool                            | Windows 7 to Windows 10          | [Link](https://krita.org) |
+| `krita`        | Krita: drawing tool                            | Windows XP to Windows 10         | [Link](https://krita.org) |
 | `legacyupdate` | Legacy Update: Windows Update for Legacy Windows | Windows 2000 to Windows 8      | [Link](https://legacyupdate.net) |
 | `libreoffice`  | LibreOffice: Office suite                      | Windows 2000 to Windows 10       | [Link](https://www.libreoffice.org) |
 | `librewolf`    | LibreWolf: private web browser                 | Windows 7 to Windows 10          | [Link](https://librewolf.net) |
@@ -131,7 +134,14 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 47 (2/2/2025) (Current):
+Version 48 (5/2/2025) (Current):
+- Added [Chromium for Windows 7](https://github.com/e3kskoy7wqk/Chromium-for-windows-7), [Firefox for Windows 7](https://github.com/e3kskoy7wqk/Firefox-for-windows-7) and Firefox Beta
+- Added Krita for Windows XP and Vista
+- Updated BCUninstaller to version 5.8.2 (W7-W10)
+- Updated Dolphin to version 5.0-16380 (W7-W8) and 2412 (W10)
+- Updated Firefox to version 135 (W10)
+
+Version 47 (2/2/2025):
 - Added Keepass
 - Changed `pale-moon` and `new-moon` to `palemoon` and `newmoon` respectively.
 - Updated CPU-Z to version 2.13 (W7-W10)
