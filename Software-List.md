@@ -39,7 +39,7 @@
 | `firefox-esr`  | Firefox ESR (Extended Support Release)         | Windows 2000 and Windows 10      | [Link](https://www.mozilla.org/firefox/enterprise) |
 | `firefox-win7` | Unofficial fork of Firefox for Windows 7 (warning: it's in Chinese) | Windows 7 and 8 | [Link](https://github.com/e3kskoy7wqk/Firefox-for-windows-7) |
 | `floorp`       | Floorp: Firefox-based browser                  | Windows 7 to Windows 10          | [Link](https://floorp.app/en/download) |
-| `foobar2000`   | foobar2000: audio player                       | Windows XP to Windows 10         | [Link](https://www.foobar2000.org) |
+| `foobar2000`   | foobar2000: audio player                       | Windows 2000 to Windows 10       | [Link](https://www.foobar2000.org) |
 | `freedownloadmanager` | Free Download Manager                   | Windows XP to Windows 10         | [Link](https://www.freedownloadmanager.org) |
 | `gimp`         | GIMP: image editor                             | Windows XP to Windows 10         | [Link](https://www.gimp.org) |
 | `handbrake`    | HandBrake: media files converter               | Windows XP to Windows 10         | [Link](https://handbrake.fr) |
@@ -134,7 +134,18 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 48 (5/2/2025) (Current):
+Version 49 (8/2/2025) (Current):
+- Added foobar2000 to Windows 2000
+- Updated Firefox-for-windows-7 to version 137.0.0.432 (W7-W8)
+- Updated foobar2000 to version 2.24.1 (W7-W10)
+- Updated IrfanView to version 4.70 (WXP-W10)
+- Updated K-Lite Codec Pack to version 18.80 (W7-W10)
+- Updated MailNews, New Moon and Serpent to build 20250208 (WXP-WV)
+- Updated MPC-HC to version 2.4.0 (W7-W10)
+- Updated NAPS2 to version 7.5.3 (W7-W10)
+- Updated Pale Moon to version 33.6.0 (W7-W10)
+
+Version 48 (5/2/2025):
 - Added [Chromium for Windows 7](https://github.com/e3kskoy7wqk/Chromium-for-windows-7), [Firefox for Windows 7](https://github.com/e3kskoy7wqk/Firefox-for-windows-7) and Firefox Beta
 - Added Krita for Windows XP and Vista
 - Updated BCUninstaller to version 5.8.2 (W7-W10)
