@@ -37,7 +37,7 @@
 | `firefox`      | Firefox: web browser                           | Windows 2000 to Windows 10       | [Link](https://www.mozilla.org/firefox) |
 | `firefox-beta` | Firefox Beta                                   | Windows 10 only                  | [Link](https://www.mozilla.org/firefox/channel/desktop/) |
 | `firefox-esr`  | Firefox ESR (Extended Support Release)         | Windows 2000 and Windows 10      | [Link](https://www.mozilla.org/firefox/enterprise) |
-| `firefox-win7` | Unofficial fork of Firefox for Windows 7 (warning: it's in Chinese) | Windows 7 and 8 | [Link](https://github.com/e3kskoy7wqk/Firefox-for-windows-7) |
+| `firefox-win7` | Unofficial fork of Firefox for Windows 7       | Windows 7 and 8 | [Link](https://github.com/e3kskoy7wqk/Firefox-for-windows-7) |
 | `floorp`       | Floorp: Firefox-based browser                  | Windows 7 to Windows 10          | [Link](https://floorp.app/en/download) |
 | `foobar2000`   | foobar2000: audio player                       | Windows 2000 to Windows 10       | [Link](https://www.foobar2000.org) |
 | `freedownloadmanager` | Free Download Manager                   | Windows XP to Windows 10         | [Link](https://www.freedownloadmanager.org) |
@@ -134,7 +134,16 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 49 (8/2/2025) (Current):
+Version 50 (26/2/2025) (Current):
+- Updated Firefox ESR to version 115.20.0 (W7-W8)
+- Updated Firefox for Windows 7 to the [reworked version](https://github.com/e3kskoy7wqk/Firefox-for-windows-7/releases/tag/rework) (W7-W8)
+- Updated Firefox Beta to version 136-b9 (W10)
+- Updated K-Meleon Win2000 to build 20241221 (W2K)
+- Updated Notepad++ to version 8.7.7 (WV-W10)
+- Updated MailNews, New Moon and Serpent to build 20250222 (WXP-WV)
+- Updated r3dfox to version 134.0.3 and r3dfox ESR to 128.7.0 (WV-W10)
+
+Version 49 (8/2/2025):
 - Added foobar2000 to Windows 2000
 - Updated Firefox-for-windows-7 to version 137.0.0.432 (W7-W8)
 - Updated foobar2000 to version 2.24.1 (W7-W10)
