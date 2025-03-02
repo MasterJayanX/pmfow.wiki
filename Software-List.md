@@ -35,7 +35,6 @@
 | `extended-kernel` | Extended Kernel                             | Windows 2000 only                | [Link](https://extendedkernel.com) |
 | `filezilla`    | Filezilla: FTP client                          | Windows 7 to Windows 10          | [Link](https://filezilla-project.org) |
 | `firefox`      | Firefox: web browser                           | Windows 2000 to Windows 10       | [Link](https://www.mozilla.org/firefox) |
-| `firefox-beta` | Firefox Beta                                   | Windows 10 only                  | [Link](https://www.mozilla.org/firefox/channel/desktop/) |
 | `firefox-esr`  | Firefox ESR (Extended Support Release)         | Windows 2000 and Windows 10      | [Link](https://www.mozilla.org/firefox/enterprise) |
 | `firefox-win7` | Unofficial fork of Firefox for Windows 7       | Windows 7 and 8 | [Link](https://github.com/e3kskoy7wqk/Firefox-for-windows-7) |
 | `floorp`       | Floorp: Firefox-based browser                  | Windows 7 to Windows 10          | [Link](https://floorp.app/en/download) |
@@ -90,6 +89,7 @@
 | `qbittorrent`  | qBitTorrent: torrent client                    | Windows 2000 to Windows 10       | [Link](https://www.qbittorrent.org) |
 | `r3dfox`       | r3dfox: Firefox fork for Windows 7 and 8.1     | Windows Vista to Windows 10      | [Link](https://eclipse.cx/projects/r3dfox) |
 | `r3dfox-esr`   | r3dfox ESR                                     | Windows Vista to Windows 8       | [Link](https://eclipse.cx/projects/r3dfox) |
+| `rainmeter`    | Rainmeter: widgets tool                        | Windows XP to Windows 10         | [Link](https://www.rainmeter.net) |
 | `retroarch`    | RetroArch: multi-emulator                      | Windows 2000 to Windows 10       | [Link](https://www.retroarch.com) |
 | `rufus`        | Rufus: creates bootable USB drives             | Windows XP to Windows 10         | [Link](https://rufus.ie) |
 | `scratch`      | Scratch: programming language with blocks      | Windows 2000 to Windows 10       | [Link](https://scratch.mit.edu) |
@@ -103,6 +103,7 @@
 | `thorium-sse3` | Thorium for SSE3-capable CPUs                  | Windows 7 to Windows 10 (64-bit) | [Link](https://thorium.rocks) |
 | `thorium-sse2` | Thorium for SSE2-capable CPUs                  | Windows 7 to Windows 10 (32-bit) | [Link](https://thorium.rocks) |
 | `thunderbird`  | Thunderbird: e-mail client                     | Windows 2000 to Windows 10       | [Link](https://www.thunderbird.net) |
+| `tightvnc`     | TightVNC: remote desktop server and client     | Windows 2000 to Windows 10       | [Link](https://www.tightvnc.com) |
 | `tor`          | Tor Browser                                    | Windows XP to Windows 10         | [Link](https://www.torproject.org) |
 | `timezones`    | 2017 timezones for Windows NT 5.x              | Windows 2000 and Windows XP      | [Link](https://msfn.org/board/topic/178377-2017-timezones-for-windows-nt-5x) |
 | `ungoogled-chromium` | Ungoogled Chromium: Chromium without Google services | Windows 7 to Windows 10 | [Link](https://ungoogled-software.github.io/ungoogled-chromium-binaries) |
@@ -112,6 +113,7 @@
 | `vlc`          | VLC Media Player                               | Windows 2000 to Windows 10       | [Link](https://www.videolan.org/vlc) |
 | `vscode`       | Visual Studio Code: text editor                | Windows 7 to Windows 10          | [Link](https://code.visualstudio.com) |
 | `vscodium`     | VSCodium: alternative to VSCode                | Windows 7 to Windows 10          | [Link](https://vscodium.com) |
+| `vxkex-next`   | VxKex-NEXT: compatibility layer for Windows 7  | Windows 7 only                   | [Link](https://github.com/YuZhouRen86/VxKex-NEXT) |
 | `waterfox`     | Waterfox: web browser                          | Windows 7 to Windows 10 (64-bit only) | [Link](https://www.waterfox.net) |
 | `winaero-tweaker` | Winaero Tweaker                             | Windows 7 to Windows 10          | [Link](https://winaero.com/winaero-tweaker) |
 | `winrar`       | WinRAR: file compressor and decompressor       | Windows XP to Windows 10         | [Link](https://www.win-rar.com) |
@@ -134,7 +136,15 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 50 (26/2/2025) (Current):
+Version 51 (1/3/2025) (Current):
+- Added Rainmeter, TightVNC and VxKex-NEXT
+- Removed Firefox Beta due to recent controversies (W10)
+- Updated Blender to version 4.3.2 (W8-W10)
+- Updated Chromium for Windows 7 to version 135.0.7038.0 (W7-W8)
+- Updated Pale Moon to version 33.6.0.1 (W7-W10)
+- Updated Supermium to version 132-r0 (WXP-W10)
+
+Version 50 (26/2/2025):
 - Updated Firefox ESR to version 115.20.0 (W7-W8)
 - Updated Firefox for Windows 7 to the [reworked version](https://github.com/e3kskoy7wqk/Firefox-for-windows-7/releases/tag/rework) (W7-W8)
 - Updated Firefox Beta to version 136-b9 (W10)
