@@ -15,6 +15,7 @@ These are the things that planned in short and long term.
 | Allowing to install multiple apps at once | ✅ | 0.4.0 |
 | Adding LTS releases | ✅ | 0.4.0 |
 | Hiding Wget's "unnecessary" information | ✅ | 0.4.0|
-| Adding Makefile | ❌ | Eventually |
 | Switching to json files for app catalogs | ❌ | 1.0 |
+| Allowing the automatic installation of applications in ZIP or 7z files | ❌ | 1.0 |
 | Showing extra data for each app, such as the version and its full name | ❌ | 1.0 |
+| Adding Makefile | ❌ | Eventually |
