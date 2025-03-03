@@ -1,7 +1,7 @@
 | Release branch | Type of branch | Latest release | Codename* | Status       | First stable release date | Latest release date | End of Support |
 | --------------| --------------- | -------------- | -------- | ------------  | ------------------------ | ------------------- | -------------- |
 | 0.5.x         | Standard        | None           | Brickell | Not released  | None                     | None                | Not defined    |
-| 0.4.x         | LTS             | 0.4.2          | Benjamin | Stable        | January 17th 2025 (0.4.0) | February 13th 2025 | January 17th 2027 |
+| 0.4.x         | LTS             | 0.4.3          | Benjamin | Stable        | January 17th 2025 (0.4.0) | March 3rd 2025 | January 17th 2027 |
 | 0.3.x         | Standard        | 0.3.2          | Adora    | Discontinued  | July 7th 2024 (0.3.0) | December 13th 2024 | January 31st 2025 |
 | 0.2.x         | Standard        | 0.2.2          | Adora    | Discontinued  | February 9th 2024 (0.2.0) | March 6th 2024 | August 31st 2024 |
 | 0.1.x         | Standard        | 0.1.5          | None     | Discontinued  | January 8th 2024 (0.1.0) | January 22nd 2024 | March 31st 2024 |
