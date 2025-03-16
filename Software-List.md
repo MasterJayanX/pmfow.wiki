@@ -9,6 +9,7 @@
 | `balenaetcher` | balenaEtcher: creates bootable drives          | Windows 7 to Windows 10          | [Link](https://www.balena.io/etcher) |
 | `basilisk`     | Basilisk: web browser                          | Windows 7 to Windows 10          | [Link](https://www.basilisk-browser.org/download.html) |
 | `bcuninstaller`| Bulk Crap Uninstaller                          | Windows XP to Windows 10         | [Link](https://www.bcuninstaller.com) |
+| `betterbird`   | BetterBird: e-mail client                      | Windows 7 to Windows 10 (64-bit) | [Link](https://www.betterbird.eu/) |
 | `bitwarden`    | Bitwarden: password manager                    | Windows 7 to Windows 10          | [Link](https://bitwarden.com) |
 | `bleachbit`    | BleachBit: deletes unnecessary files from your system | Windows 7 to Windows 10   | [Link](https://www.bleachbit.org) |
 | `blender`      | Blender: 3D modeling tool                      | Windows 2000 to Windows 10       | [Link](https://www.blender.org) |
@@ -98,7 +99,7 @@
 | `sharex`       | ShareX: screenshot tool                        | Windows XP to Windows 10         | [Link](https://getsharex.com) |
 | `snes9x`       | Snes9x: SNES emulator                          | Windows XP to Windows 10         | [Link](https://www.snes9x.com/downloads.php) |
 | `sumatrapdf`   | SumatraPDF: PDF reader                         | Windows 2000 to Windows 10       | [Link](https://www.sumatrapdfreader.org/free-pdf-reader.html) |
-| `supermium`    | Supermium: web browser for Legacy Windows      | Windows XP to Windows 8.1        | [Link](https://win32subsystem.live/supermium/) |
+| `supermium`    | Supermium: web browser for Legacy Windows      | Windows XP to Windows 10         | [Link](https://win32subsystem.live/supermium/) |
 | `thorium`      | Thorium: Chromium-based browser                | Windows XP to Windows 10         | [Link](https://thorium.rocks) |
 | `thorium-sse3` | Thorium for SSE3-capable CPUs                  | Windows 7 to Windows 10 (64-bit) | [Link](https://thorium.rocks) |
 | `thorium-sse2` | Thorium for SSE2-capable CPUs                  | Windows 7 to Windows 10 (32-bit) | [Link](https://thorium.rocks) |
@@ -136,7 +137,18 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 51 (1/3/2025) (Current):
+Version 52 (16/3/2025) (Current):
+- Added Betterbird (W7-W10)
+- Added Supermium for Windows 10
+- Updated Chroimum for Windows 7 to version 134 (stable) (W7-W8)
+- Updated Firefox for Windows 7 to version 138.0 (W7-W8)
+- Updated Legacy Update to version 1.11 (W2K-W8)
+- Updated New Moon and Serpent to build 20250315 (WXP-WV)
+- Updated PeaZip to version 10.3.0 (W2K-W10)
+- Updated r3dfox to version 135 and r3dfox-esr to version 128.8.0 (WV-W10)
+- Updated Supermium to version 132-r1 (WXP-W10)
+
+Version 51 (1/3/2025):
 - Added Rainmeter, TightVNC and VxKex-NEXT
 - Removed Firefox Beta due to recent controversies (W10)
 - Updated Blender to version 4.3.2 (W8-W10)
