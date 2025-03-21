@@ -140,7 +140,7 @@ W10: Windows 10/11
 Version 52 (16/3/2025) (Current):
 - Added Betterbird (W7-W10)
 - Added Supermium for Windows 10
-- Updated Chroimum for Windows 7 to version 134 (stable) (W7-W8)
+- Updated Chromium for Windows 7 to version 134 (stable) (W7-W8)
 - Updated Firefox for Windows 7 to version 138.0 (W7-W8)
 - Updated Legacy Update to version 1.11 (W2K-W8)
 - Updated New Moon and Serpent to build 20250315 (WXP-WV)
