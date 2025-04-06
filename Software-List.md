@@ -137,7 +137,17 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 52 (16/3/2025) (Current):
+Version 53 (5/4/2025) **(Current)**:
+- Updated Chromium for Windows 7 to version 135 (W7-W8)
+- Downgraded Firefox for Windows 7 to version 137.0, due to stability (W7-W8)
+- Updated MailNews, New Moon and Serpento to build 20250405 (WXP-WV)
+- Updated MPC-HC to version 2.4.1 (W7-W10)
+- Updated Notepad++ to version 8.7.9 (WV-W10)
+- Updated Pale Moon to version 33.6.1 (W7-W10)
+- Updated Pidgin to version 2.14.14 (W7-W10)
+- Updated Supermium to version 132-r2 (WXP-W10)
+
+Version 52 (16/3/2025):
 - Added Betterbird (W7-W10)
 - Added Supermium for Windows 10
 - Updated Chromium for Windows 7 to version 134 (stable) (W7-W8)
