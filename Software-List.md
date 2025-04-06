@@ -40,7 +40,7 @@
 | `floorp`       | Floorp: Firefox-based browser                  | Windows 7 to Windows 10          | [Link](https://floorp.app/en/download) |
 | `foobar2000`   | foobar2000: audio player                       | Windows 2000 to Windows 10       | [Link](https://www.foobar2000.org) |
 | `freedownloadmanager` | Free Download Manager                   | Windows XP to Windows 10         | [Link](https://www.freedownloadmanager.org) |
-| `gimp`         | GIMP: image editor                             | Windows XP to Windows 10         | [Link](https://www.gimp.org) |
+| `gimp`         | GIMP: image editor                             | Windows 2000 to Windows 10       | [Link](https://www.gimp.org) |
 | `handbrake`    | HandBrake: media files converter               | Windows XP to Windows 10         | [Link](https://handbrake.fr) |
 | `iexplore`     | Internet Explorer                              | Windows 2000 to Windows 7        | [Link](https://www.microsoft.com/ie) |
 | `imdisk`       | ImDisk: mounts virtual disks                   | Windows 2000 to Windows 10       | [Link](http://www.ltr-data.se/opencode.html/#ImDisk) |
@@ -137,6 +137,7 @@ W10: Windows 10/11
 
 Version 53-r1 (6/4/2025) **(Current)**:
 - Fixed broken links for ClamWin and GIMP
+- Added GIMP for Windows 2000
 - Downgraded GIMP to version 2.8.22 (WXP-WV) and updated it to 3.0.2 (W10)
 - Removed CDBurnerXP and Paint.NET due to issues with their download links
 
