@@ -16,7 +16,6 @@
 | `blendercompat`| BlenderCompat: Blender for Windows 7           | Windows 7 and Windows 8/8.1 (64-bit) | [Link](https://www.blender.org/download/previous-versions) |
 | `brave`        | Brave: private web browser                     | Windows 7 to Windows 10          | [Link](https://brave.com) |
 | `calibre`      | calibre: e-book manager                        | Windows Vista to Windows 10      | [Link](https://calibre-ebook.com) |
-| `cdburnerxp`   | CDBurnerXP                                     | Windows XP to Windows 10         | [Link](https://cdburnerxp.se) |
 | `chromium`     | Chromium: web browser                          | Windows XP to Windows 10         | [Link](https://chromium.woolyss.com) |
 | `chromium-nosync`| Chromium without Google account sync         | Windows 7 to Windows 10          | [Link](https://chromium.woolyss.com) |
 | `chromium-win7` | Unofficial fork of Chromium for Windows 7     | Windows 7 and 8                  | [Link](https://github.com/e3kskoy7wqk/Chromium-for-windows-7) |
@@ -79,7 +78,6 @@
 | `openoffice`   | OpenOffice: Office suite                       | Windows 2000 to Windows Vista    | [Link](https://www.openoffice.org) |
 | `open-shell`   | Open-Shell                                     | Windows 7 to Windows 10          | [Link](https://open-shell.github.io/Open-Shell-Menu) |
 | `openttd`      | OpenTTD: Simulation game                       | Windows 2000 to Windows 10       | [Link](https://www.openttd.org) |
-| `paint.net`    | Paint.NET: image editor                        | Windows XP to Windows 10         | [Link](https://www.getpaint.net) |
 | `palemoon`    | Pale Moon: web browser                         | Windows 7 to Windows 10          | [Link](https://www.palemoon.org) |
 | `peazip`       | PeaZip: file compressor and decompressor       | Windows 2000 to Windows 10       | [Link](https://peazip.github.io) |
 | `pidgin`       | Pidgin: chat client                            | Windows 2000 to Windows 10       | [Link](https://pidgin.im) |
@@ -137,7 +135,12 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 53 (5/4/2025) **(Current)**:
+Version 53-r1 (6/4/2025) **(Current)**:
+- Fixed broken links for ClamWin and GIMP
+- Downgraded GIMP to version 2.8.22 (WXP-WV) and updated it to 3.0.2 (W10)
+- Removed CDBurnerXP and Paint.NET due to issues with their download links
+
+Version 53 (5/4/2025):
 - Updated Chromium for Windows 7 to version 135 (W7-W8)
 - Downgraded Firefox for Windows 7 to version 137.0, due to stability (W7-W8)
 - Updated MailNews, New Moon and Serpento to build 20250405 (WXP-WV)
