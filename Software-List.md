@@ -64,8 +64,7 @@
 | `mpc-hc`       | Media Player Classic Home Cinema (MPC-HC)      | Windows XP to Windows 10         | [Link](https://github.com/clsid2/mpc-hc/releases) |
 | `mpv`          | mpv: Media Player                              | Windows 7 to Windows 10          | [Link](https://mpv.io) |
 | `multimc`      | MultiMC: open source Minecraft Launcher        | Windows XP to Windows 10         | [Link](https://multimc.org) |
-| `mypal`        | Mypal 29.3.0: web browser                      | Windows XP and Windows Vista     | [Link](https://www.mypal-browser.org/download.html) |
-| `mypal68`      | Mypal 68.x: web browser                        | Windows XP and Windows Vista     | [Link](https://github.com/Feodor2/Mypal68) |
+| `mypal` / `mypal68` | Mypal 68: web browser                     | Windows XP and Windows Vista     | [Link](https://github.com/Feodor2/Mypal68) |
 | `naps2`        | NAPS2: PDF scanner                             | Windows XP to Windows 10         | [Link](https://www.naps2.com) |
 | `newmoon`     | New Moon: fork of Pale Moon for XP             | Windows 2000 to Windows Vista    | [Link](https://github.com/roytam1/UXP) |
 | `nlite`        | nLite                                          | Windows XP to Windows 7          | [Link](https://www.nliteos.com) |
@@ -83,8 +82,7 @@
 | `pidgin`       | Pidgin: chat client                            | Windows 2000 to Windows 10       | [Link](https://pidgin.im) |
 | `playnite`     | Playnite: game launcher                        | Windows 7 to Windows 10          | [Link](https://playnite.link) |
 | `putty`        | PuTTY: SSH client                              | Windows 2000 to Windows 10       | [Link](https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) |
-| `python`       | Python 2: programming language                 | Windows 2000 to Windows Vista    | [Link](https://www.python.org/downloads/release/python-2718) |
-| `python3`      | Python 3: programming language                 | Windows 2000 to Windows 10       | [Link](https://www.python.org) |
+| `python` / `python3` | Python: programming language             | Windows 2000 to Windows 10       | [Link](https://www.python.org) |
 | `qbittorrent`  | qBitTorrent: torrent client                    | Windows 2000 to Windows 10       | [Link](https://www.qbittorrent.org) |
 | `r3dfox`       | r3dfox: Firefox fork for Windows 7 and 8.1     | Windows Vista to Windows 10      | [Link](https://eclipse.cx/projects/r3dfox) |
 | `r3dfox-esr`   | r3dfox ESR                                     | Windows Vista to Windows 8       | [Link](https://eclipse.cx/projects/r3dfox) |
@@ -135,7 +133,14 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 53-r1 (6/4/2025) **(Current)**:
+Version 54 (19/4/2025) **(Current)**:
+- Removed the old version of Mypal, due to it being outdated.
+- Updated LibreOffice to version 25.2.2 (W7-W10)
+- Updated MailNews, New Moon and Serpent to build 20250419 (WXP-WV)
+- Updated MPC-HC to version 2.4.2 (W7-W10)
+- Updated Mypal to version 68.14.8b (WXP-WV)
+
+Version 53-r1 (6/4/2025):
 - Fixed broken links for ClamWin and GIMP
 - Added GIMP for Windows 2000
 - Downgraded GIMP to version 2.8.22 (WXP-WV) and updated it to 3.0.2 (W10)
