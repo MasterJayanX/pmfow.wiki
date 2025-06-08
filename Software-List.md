@@ -133,7 +133,18 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 54 (19/4/2025) **(Current)**:
+Version 55 (7/6/2025) **(Current)**:
+- Updated Basilisk to build 20250422 (W7-W10)
+- Updated Chromium for Windows 7 to version 137 (W7-W8)
+- Updated Firefox and Firefox for Windows 7 to version 139 (W7-W10)
+- Updated MPC-HC to version 2.4.3.6 (W7-W10)
+- Updated Pale Moon to version 33.7.2 (W7-W10)
+- Updated PeaZip to version 10.4.0 (W2K-W10)
+- Updated r3dfox to version 139.0.3 (WV-W10)
+- Updated Supermium to version 132-r4 (WXP-W10)
+- Updated UXP apps (MailNews, New Moon and Serpent) to build 20250531 (WXP-WV)
+
+Version 54 (19/4/2025):
 - Removed the old version of Mypal, due to it being outdated.
 - Updated LibreOffice to version 25.2.2 (W7-W10)
 - Updated MailNews, New Moon and Serpent to build 20250419 (WXP-WV)
