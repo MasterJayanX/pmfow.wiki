@@ -133,7 +133,18 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 55 (7/6/2025) **(Current)**:
+Version 56 (16/8/2025) **(Current)**:
+- Updated Chromium for Windows 7 to version 139 (W7-W8)
+- Updated Firefox and Firefox ESR to the latest version to date (W7-W10)
+- Updated Firefox for Windows 7 to version 141.0 (W7-W8)
+- Updated LibreOffice to version 25.2.5 (W7-W10)
+- Updated MailNews, New Moon and Serpent to build 20250809 (WXP-WV)
+- Updated MPC-HC to version 2.5.2 (W7-W10)
+- Updated Mypal to version 74.1.1 (WXP-WV)
+- Updated r3dfox to version 140.0.4 (WV-W10)
+- Updated Supermium to version 132-r5-01 (WXP-W10)
+
+Version 55 (7/6/2025):
 - Updated Basilisk to build 20250422 (W7-W10)
 - Updated Chromium for Windows 7 to version 137 (W7-W8)
 - Updated Firefox and Firefox for Windows 7 to version 139 (W7-W10)
