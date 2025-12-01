@@ -33,6 +33,7 @@
 | `epsxe`        | ePSXe: PS1 emulator                            | Windows XP to Windows 10         | [Link](https://www.epsxe.com) |
 | `everything`   | Everything: search tool                        | Windows XP to Windows 10         | [Link](https://www.voidtools.com) |
 | `extended-kernel` | Extended Kernel                             | Windows 2000 only                | [Link](https://extendedkernel.com) |
+| `fastfetch`    | Fastfetch: see your PC's specs on the terminal | Windows 7 to Windows 10 (64-bit) | [Link](https://github.com/fastfetch-cli/fastfetch)
 | `filezilla`    | Filezilla: FTP client                          | Windows 7 to Windows 10          | [Link](https://filezilla-project.org) |
 | `firefox`      | Firefox: web browser                           | Windows 2000 to Windows 10       | [Link](https://www.mozilla.org/firefox) |
 | `firefox-esr`  | Firefox ESR (Extended Support Release)         | Windows 2000 and Windows 10      | [Link](https://www.mozilla.org/firefox/enterprise) |
@@ -133,7 +134,22 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 56 (16/8/2025) **(Current)**:
+Version 57 (1/12/2025) **(Current)**
+- Added Fastfetch (x64 only)
+- Updated 7-Zip to version 25.01 (W2K-W10)
+- Updated Firefox and Firefox ESR to the latest versions (W7-W10)
+- Updated Firefox for Windows 7 to version 144.0 (W7-W8)
+- Updated IrfanView to version 4.73 (WXP-W10)
+- Updated MPC-HC to version 2.5.5 (W7-W10)
+- Updated Mypal to version 74.1.4 (WXP-WV)
+- Updated New Moon and Serpent to build 20251018 (WXP-WV)
+- Updated Notepad++ to version 8.8.8 (W7-W10)
+- Updated Pale Moon to version 33.9.1 (W7-W10)
+- Updated r3dfox and r3dfox-esr to the latest versions (WV-W8)
+- Updated RetroArch to version 1.22.1 (W2K-W10)
+- Updated Supermium to version 138-r7 (WXP-W10)
+
+Version 56 (16/8/2025):
 - Updated Chromium for Windows 7 to version 139 (W7-W8)
 - Updated Firefox and Firefox ESR to the latest version to date (W7-W10)
 - Updated Firefox for Windows 7 to version 141.0 (W7-W8)
