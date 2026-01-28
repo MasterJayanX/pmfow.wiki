@@ -134,7 +134,15 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 57 (1/12/2025) **(Current)**
+Version 58 (28/1/2026) **(Current)**:
+- Updated Chromium for Windows 7 to version 144 (WV-W10)
+- Updated Everything to version 1.4.1.1032 (WXP-W10)
+- Updated Firefox and Firefox for Windows 7 to version 142 (W7-W10)
+- Updated New Moon and Serpent to build 20260117 (WXP-WV)
+- Updated Supermium to version 138-r9 (WXP-W10)
+- Updated VLC to version 3.0.23 (WXP-W10)
+
+Version 57 (1/12/2025):
 - Added Fastfetch (x64 only)
 - Updated 7-Zip to version 25.01 (W2K-W10)
 - Updated Firefox and Firefox ESR to the latest versions (W7-W10)
