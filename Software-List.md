@@ -45,6 +45,7 @@
 | `handbrake`    | HandBrake: media files converter               | Windows XP to Windows 10         | [Link](https://handbrake.fr) |
 | `iexplore`     | Internet Explorer                              | Windows 2000 to Windows 7        | [Link](https://www.microsoft.com/ie) |
 | `imdisk`       | ImDisk: mounts virtual disks                   | Windows 2000 to Windows 10       | [Link](http://www.ltr-data.se/opencode.html/#ImDisk) |
+| `imgburn`      | ImgBurn                                        | Windows 2000 to Windows 10       | [Link](https://download.imgburn.com/SetupImgBurn_2.5.8.0.exe) |
 | `inkscape`     | Inkscape: vector graphics editor               | Windows 2000 to Windows 10       | [Link](https://inkscape.org) |
 | `irfanview`    | IrfanView: image viewer                        | Windows 2000 to Windows 10       | [Link](https://www.irfanview.com) |
 | `itunes`       | iTunes: audio player                           | Windows XP to Windows 10         | [Link](https://www.apple.com/itunes) |
@@ -134,7 +135,19 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 58 (28/1/2026) **(Current)**:
+Version 60 (30/6/2026) **(Current)**:
+- Added ImgBurn
+- Updated 7-zip to version 26.02 (W2K-W10)
+- Updated Chromium to version 149 (W10)
+- Updated Firefox to version 152 (W10)
+- Updated MailNews, New Moon and Serpent to the current June 2026 builds (WXP-WV)
+- Updated MPC-HC to version 2.7.3 (W7-W10)
+- Updated Mypal to version 78.0.2 (WXP-WV)
+- Updated Pale Moon to version 34.3.1 (W7-W10)
+- Updated r3dfox to version 151 (WV-W10)
+- Updated Supermium to version 144-r4 (WXP-W10)
+
+Version 58 (28/1/2026):
 - Updated Chromium for Windows 7 to version 144 (WV-W10)
 - Updated Everything to version 1.4.1.1032 (WXP-W10)
 - Updated Firefox and Firefox for Windows 7 to version 142 (W7-W10)
