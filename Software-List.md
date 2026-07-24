@@ -43,9 +43,11 @@
 | `freedownloadmanager` | Free Download Manager                   | Windows XP to Windows 10         | [Link](https://www.freedownloadmanager.org) |
 | `gimp`         | GIMP: image editor                             | Windows 2000 to Windows 10       | [Link](https://www.gimp.org) |
 | `handbrake`    | HandBrake: media files converter               | Windows XP to Windows 10         | [Link](https://handbrake.fr) |
+| `iceape`       | IceApe: web browser and e-mail suite           | Windows XP and Windows Vista     | [Link](https://rtfreesoft.blogspot.com/) |
+| `icedove`      | IceDove: e-mail client                         | Windows XP and Windows Vista     | [Link](https://rtfreesoft.blogspot.com/) |
 | `iexplore`     | Internet Explorer                              | Windows 2000 to Windows 7        | [Link](https://www.microsoft.com/ie) |
 | `imdisk`       | ImDisk: mounts virtual disks                   | Windows 2000 to Windows 10       | [Link](http://www.ltr-data.se/opencode.html/#ImDisk) |
-| `imgburn`      | ImgBurn                                        | Windows 2000 to Windows 10       | [Link](https://download.imgburn.com/SetupImgBurn_2.5.8.0.exe) |
+| `imgburn`      | ImgBurn                                        | Windows 2000 to Windows 10       | [Link](https://imgburn.com) |
 | `inkscape`     | Inkscape: vector graphics editor               | Windows 2000 to Windows 10       | [Link](https://inkscape.org) |
 | `irfanview`    | IrfanView: image viewer                        | Windows 2000 to Windows 10       | [Link](https://www.irfanview.com) |
 | `itunes`       | iTunes: audio player                           | Windows XP to Windows 10         | [Link](https://www.apple.com/itunes) |
@@ -135,7 +137,10 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 60 (30/6/2026) **(Current)**:
+Version 61 (24/7/2026) **(Current)**:
+- Changelog too long to show it here (See [Commit cbc57fe](https://github.com/MasterJayanX/pmfow/commit/cbc57fe184f0f7311a5a1af515e0b9187286fe91) for more info).
+
+Version 60 (30/6/2026):
 - Added ImgBurn
 - Updated 7-zip to version 26.02 (W2K-W10)
 - Updated Chromium to version 149 (W10)
