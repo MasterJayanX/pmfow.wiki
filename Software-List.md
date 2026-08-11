@@ -137,7 +137,10 @@ W10: Windows 10/11
 
 ### Versions:
 
-Version 61 (24/7/2026) **(Current)**:
+Version 62 (10/8/2026) **(Current)**:
+- [Full changelog](https://github.com/MasterJayanX/pmfow/commit/a1090162d347d9ec67baafe7e33d30f011be35ed)
+
+Version 61 (24/7/2026):
 - Changelog too long to show it here (See [Commit cbc57fe](https://github.com/MasterJayanX/pmfow/commit/cbc57fe184f0f7311a5a1af515e0b9187286fe91) for more info).
 
 Version 60 (30/6/2026):
@@ -151,6 +154,9 @@ Version 60 (30/6/2026):
 - Updated Pale Moon to version 34.3.1 (W7-W10)
 - Updated r3dfox to version 151 (WV-W10)
 - Updated Supermium to version 144-r4 (WXP-W10)
+
+Version 59 (19/4/2026):
+- [Full changelog](https://github.com/MasterJayanX/pmfow/commit/92e00927907dd93ea2f1aa62641a5aef8eefd068)
 
 Version 58 (28/1/2026):
 - Updated Chromium for Windows 7 to version 144 (WV-W10)
